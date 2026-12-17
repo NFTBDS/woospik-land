@@ -1,0 +1,135 @@
+{
+  "date": "2026-12-06",
+  "baseVersion": 10,
+  "baseCommit": "fec0c508258fe54cbcbbd67937ad56caf584c10e",
+  "newServices": [
+    {
+      "id": "DIR-C011",
+      "category": 4,
+      "name": "키움증권",
+      "description": "주식 거래 서비스",
+      "url": "https://www.kiwoom.com/h/main",
+      "section": "증권사"
+    },
+    {
+      "id": "DIR-C012",
+      "category": 8,
+      "name": "헌법재판소 결정례",
+      "description": "헌법재판 결정례 검색",
+      "url": "https://isearch.ccourt.go.kr/main.do",
+      "section": ""
+    },
+    {
+      "id": "DIR-C013",
+      "category": 8,
+      "name": "온라인행정심판",
+      "description": "행정심판 청구",
+      "url": "https://simpan.go.kr/eas/aa/ac/100/itdc.do?cmnMenuCd=E03010100",
+      "section": ""
+    },
+    {
+      "id": "DIR-C015",
+      "category": 3,
+      "name": "경상북도개발공사 분양·임대",
+      "description": "경북 공공주택·택지 분양, 임대 및 보상 공고 안내",
+      "url": "https://www.gbdc.co.kr",
+      "section": ""
+    },
+    {
+      "id": "DIR-C016",
+      "category": 3,
+      "name": "전북개발공사 분양·임대 공고",
+      "description": "지역 개발사업 및 공급공고",
+      "url": "https://www.jbdc.co.kr/sale_lease/sale_lease.do",
+      "section": ""
+    },
+    {
+      "id": "DIR-C017",
+      "category": 4,
+      "name": "부동산투자회사 정보시스템",
+      "description": "리츠 공시 조회",
+      "url": "https://reits.molit.go.kr/pub/main/mainPage",
+      "section": ""
+    },
+    {
+      "id": "DIR-C019",
+      "category": 18,
+      "name": "공유누리",
+      "description": "공공 개방자원 검색·예약",
+      "url": "https://www.eshare.go.kr/UserPortal/Upm/Main/index.do",
+      "section": ""
+    },
+    {
+      "id": "DIR-C021",
+      "category": 7,
+      "name": "서울도시공간포털",
+      "description": "도시계획 열람",
+      "url": "https://urban.seoul.go.kr/view/new/main.html",
+      "section": ""
+    },
+    {
+      "id": "DIR-C022",
+      "category": 11,
+      "name": "건축공간연구원 건축도시정책정보센터",
+      "description": "건축·도시 정책자료 검색",
+      "url": "https://www.aurum.re.kr",
+      "section": ""
+    },
+    {
+      "id": "DIR-C023",
+      "category": 10,
+      "name": "국토교통 기업지원허브",
+      "description": "국토교통 분야 기업 지원사업 검색",
+      "url": "https://hub.kaia.re.kr/index",
+      "section": ""
+    },
+    {
+      "id": "DIR-C024",
+      "category": 20,
+      "name": "궁능유적본부",
+      "description": "궁궐·왕릉 관람 안내",
+      "url": "https://royal.khs.go.kr/ROYAL/main/index.do",
+      "section": ""
+    },
+    {
+      "id": "DIR-C025",
+      "category": 20,
+      "name": "서울시 공공서비스예약",
+      "description": "서울시 공공시설·프로그램 예약",
+      "url": "https://yeyak.seoul.go.kr/web/main.do",
+      "section": ""
+    },
+    {
+      "id": "DIR-C026",
+      "category": 7,
+      "name": "한국농어촌공사 농지은행",
+      "description": "농지 매매·임대 사업 안내",
+      "url": "https://www.fbo.or.kr/index.do",
+      "section": ""
+    },
+    {
+      "id": "DIR-C027",
+      "category": 4,
+      "name": "한국주택금융공사 인터넷 금융서비스",
+      "description": "주택대출 진행·계좌 조회 등 한국주택금융공사 온라인 업무",
+      "url": "https://bank.hf.go.kr/",
+      "section": ""
+    },
+    {
+      "id": "DIR-C028",
+      "category": 7,
+      "name": "국토환경성평가지도",
+      "description": "토지 환경성평가 지도",
+      "url": "https://ecvam.neins.go.kr/main.do",
+      "section": ""
+    }
+  ],
+  "duplicate": [
+    "DIR-C020"
+  ],
+  "followUp": [
+    "DIR-C014",
+    "DIR-C018"
+  ],
+  "brokerageStatus": "No new operating status independently confirmed"
+}

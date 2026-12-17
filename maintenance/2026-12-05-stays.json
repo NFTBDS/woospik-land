@@ -1,0 +1,131 @@
+{
+  "date": "2026-12-05",
+  "parent": "여행 숙박",
+  "records": [
+    {
+      "section": "민박",
+      "name": "제주 농어촌민박 디지털협동조합",
+      "source": "https://jmcoop.co.kr"
+    },
+    {
+      "section": "민박",
+      "name": "저지돌담민박",
+      "source": "https://www.visitjeju.net/kareumstay/ko/hosts/svh-hsv-existing-stay-63"
+    },
+    {
+      "section": "민박",
+      "name": "태안군 민박 목록",
+      "source": "https://www.taean.go.kr/prog/hotelData/tour/sub05_03_03/list.do?gubunCode=H03"
+    },
+    {
+      "section": "민박",
+      "name": "바다여행 어촌 숙박",
+      "source": "https://www.seantour.kr/newseantour/fhlg/styng/styngList.do"
+    },
+    {
+      "section": "호텔",
+      "name": "호텔업 등급결정사업",
+      "source": "https://www.hotelrating.or.kr"
+    },
+    {
+      "section": "호텔",
+      "name": "문화체육관광부 전국호텔현황",
+      "source": "https://www.data.go.kr/data/15118900/fileData.do"
+    },
+    {
+      "section": "호텔",
+      "name": "롯데호텔앤리조트",
+      "source": "https://www.lottehotel.com"
+    },
+    {
+      "section": "호텔",
+      "name": "파라다이스 호텔 부산",
+      "source": "https://www.busanparadisehotel.co.kr"
+    },
+    {
+      "section": "호텔",
+      "name": "조선호텔앤리조트",
+      "source": "https://www.josunhotel.com"
+    },
+    {
+      "section": "펜션",
+      "name": "강화군 펜션 안내",
+      "source": "https://www.ganghwa.go.kr/tour/locinfo/pension/pensionList.do?order=day2"
+    },
+    {
+      "section": "펜션",
+      "name": "태안 무지개펜션",
+      "source": "https://www.taeanrainbow.com/reservation"
+    },
+    {
+      "section": "펜션",
+      "name": "학암포 코스트밸리",
+      "source": "https://coastvalley.kr/reservation.html"
+    },
+    {
+      "section": "한옥·체험",
+      "name": "전주한옥마을 숙박 안내",
+      "source": "https://hanok.jeonju.go.kr/contents/lodgment"
+    },
+    {
+      "section": "한옥·체험",
+      "name": "템플스테이",
+      "source": "https://www.templestay.com"
+    },
+    {
+      "section": "숲속숙소·야영",
+      "name": "산림청 숲나들e",
+      "source": "https://www.foresttrip.go.kr/rep/or/fcfsRsrvtMain.do?hmpgId=FRIP&menuId=001001"
+    },
+    {
+      "section": "숲속숙소·야영",
+      "name": "국립공원공단 예약시스템",
+      "source": "https://reservation.knps.or.kr"
+    },
+    {
+      "section": "숲속숙소·야영",
+      "name": "고캠핑",
+      "source": "https://www.gocamping.or.kr"
+    },
+    {
+      "section": "호텔",
+      "name": "해비치 호텔앤드리조트",
+      "source": "https://www.haevichi.com"
+    },
+    {
+      "section": "호텔",
+      "name": "워커힐 호텔앤리조트",
+      "source": "https://www.walkerhill.com"
+    },
+    {
+      "section": "호텔",
+      "name": "글래드 호텔",
+      "source": "https://www.glad-hotels.com"
+    },
+    {
+      "section": "호텔",
+      "name": "라한호텔",
+      "source": "https://www.lahanhotels.com"
+    },
+    {
+      "section": "민박",
+      "name": "웰촌 농촌여행",
+      "source": "https://www.welchon.com"
+    },
+    {
+      "section": "펜션",
+      "name": "남해 달빛2그램",
+      "source": "https://www.moonlight2g.kr"
+    },
+    {
+      "section": "펜션",
+      "name": "가평 모닝필하우스",
+      "source": "https://morningfeel.co.kr/reservation/reservation.html"
+    },
+    {
+      "section": "펜션",
+      "name": "가평 탑펜션",
+      "source": "https://www.gptop.kr/reservation1"
+    }
+  ]
+}

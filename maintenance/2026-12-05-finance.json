@@ -1,0 +1,119 @@
+{
+  "date": "2026-12-05",
+  "parent": "대출·금융",
+  "records": [
+    {
+      "section": "은행",
+      "name": "KB국민은행",
+      "source": "https://www.kbstar.com"
+    },
+    {
+      "section": "은행",
+      "name": "신한은행",
+      "source": "https://www.shinhan.com"
+    },
+    {
+      "section": "은행",
+      "name": "우리은행",
+      "source": "https://www.wooribank.com"
+    },
+    {
+      "section": "은행",
+      "name": "하나은행",
+      "source": "https://www.kebhana.com/cont/mall/index.jsp"
+    },
+    {
+      "section": "은행",
+      "name": "IBK기업은행",
+      "source": "https://www.ibk.co.kr"
+    },
+    {
+      "section": "은행",
+      "name": "카카오뱅크",
+      "source": "https://www.kakaobank.com"
+    },
+    {
+      "section": "은행",
+      "name": "토스뱅크",
+      "source": "https://www.tossbank.com"
+    },
+    {
+      "section": "은행",
+      "name": "케이뱅크",
+      "source": "https://www.kbanknow.com/web/web-home/home/main"
+    },
+    {
+      "section": "은행",
+      "name": "BNK부산은행",
+      "source": "https://www.busanbank.co.kr/ib20/mnu/BHP00001"
+    },
+    {
+      "section": "은행",
+      "name": "BNK경남은행",
+      "source": "https://www.knbank.co.kr/ib20/mnu/BHP000000000001"
+    },
+    {
+      "section": "은행",
+      "name": "JB전북은행",
+      "source": "https://www.jbbank.co.kr"
+    },
+    {
+      "section": "은행",
+      "name": "SC제일은행",
+      "source": "https://www.standardchartered.co.kr"
+    },
+    {
+      "section": "은행",
+      "name": "Sh수협은행",
+      "source": "https://www.suhyup-bank.com"
+    },
+    {
+      "section": "증권사",
+      "name": "미래에셋증권",
+      "source": "https://securities.miraeasset.com"
+    },
+    {
+      "section": "증권사",
+      "name": "신한투자증권",
+      "source": "https://www.shinhansec.com"
+    },
+    {
+      "section": "증권사",
+      "name": "하나증권",
+      "source": "https://www.hanaw.com"
+    },
+    {
+      "section": "증권사",
+      "name": "유안타증권",
+      "source": "https://www.myasset.com"
+    },
+    {
+      "section": "증권사",
+      "name": "한화투자증권",
+      "source": "https://www.hanwhawm.com"
+    },
+    {
+      "section": "증권사",
+      "name": "토스증권",
+      "source": "https://www.tossinvest.com"
+    },
+    {
+      "section": "증권사",
+      "name": "카카오페이증권",
+      "source": "https://www.kakaopaysec.com"
+    }
+  ],
+  "pending": [
+    "NH농협은행",
+    "광주은행",
+    "KB증권",
+    "NH투자증권",
+    "삼성증권",
+    "메리츠증권",
+    "한국투자증권",
+    "키움증권",
+    "대신증권",
+    "교보증권"
+  ],
+  "pendingReason": "공식 목적지 재접속 또는 점검·접근 제한 해제 후 확인"
+}

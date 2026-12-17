@@ -1,0 +1,284 @@
+{
+  "date": "2026-12-04",
+  "topics": [
+    2,
+    4,
+    6,
+    7,
+    12,
+    17,
+    18,
+    19
+  ],
+  "next": [
+    0,
+    1,
+    3,
+    5,
+    10,
+    11,
+    20,
+    21
+  ],
+  "newServices": [
+    {
+      "category": 2,
+      "name": "서울시 상가임대차 온라인 상담",
+      "url": "https://sftc.seoul.go.kr/fe/ld/cnslt/NR_list.do"
+    },
+    {
+      "category": 2,
+      "name": "한국부동산원·LH 임대차분쟁조정위원회",
+      "url": "https://adrhome.reb.or.kr/adrhome/reb/main"
+    },
+    {
+      "category": 4,
+      "name": "HF 주택금융통계시스템",
+      "url": "https://houstat.hf.go.kr/research/portal/main/indexPage.do"
+    },
+    {
+      "category": 4,
+      "name": "한국은행 경제통계시스템 ECOS",
+      "url": "https://ecos.bok.or.kr/mobile/"
+    },
+    {
+      "category": 6,
+      "name": "국토교통부 부동산거래 전자계약시스템",
+      "url": "https://irts.molit.go.kr/usr/index.do"
+    },
+    {
+      "category": 6,
+      "name": "대한민국 법원 전자공탁",
+      "url": "https://ekt.scourt.go.kr"
+    },
+    {
+      "category": 7,
+      "name": "산업입지정보센터",
+      "url": "https://www.industryland.or.kr"
+    },
+    {
+      "category": 7,
+      "name": "LH 씨리얼",
+      "url": "https://seereal.lh.or.kr"
+    },
+    {
+      "category": 12,
+      "name": "캠코 국유재산포털",
+      "url": "https://gpminwon.kamco.or.kr"
+    },
+    {
+      "category": 12,
+      "name": "예금보험공사 부동산 공매 매물 API",
+      "url": "https://www.data.go.kr/data/15116991/openapi.do"
+    },
+    {
+      "category": 17,
+      "name": "중앙공동주택관리 분쟁조정위원회",
+      "url": "https://namc.molit.go.kr"
+    },
+    {
+      "category": 17,
+      "name": "중앙공동주택관리지원센터",
+      "url": "https://myapt.molit.go.kr"
+    },
+    {
+      "category": 18,
+      "name": "법원 전자가족관계등록시스템",
+      "url": "https://efamily.scourt.go.kr"
+    },
+    {
+      "category": 18,
+      "name": "화성특례시 통합예약시스템",
+      "url": "https://yeyak.hscity.go.kr"
+    },
+    {
+      "category": 19,
+      "name": "질병관리청 예방접종도우미",
+      "url": "https://nip.kdca.go.kr/irhp/index.html"
+    },
+    {
+      "category": 19,
+      "name": "식약처 의약품안전나라",
+      "url": "https://nedrug.mfds.go.kr/index.jsp"
+    }
+  ],
+  "sources": [
+    "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC",
+    "https://gris.gg.go.kr/reb/selectRebListView.do",
+    "https://www.gov.kr/portal/orgSite"
+  ],
+  "existingLinks": [
+    [
+      "rt.molit.go.kr",
+      "정상"
+    ],
+    [
+      "www.reb.or.kr/r-one/",
+      "정상"
+    ],
+    [
+      "www.law.go.kr/법령/주택임대차보호법",
+      "정상"
+    ],
+    [
+      "www.khug.or.kr",
+      "직접 접속 미확인"
+    ],
+    [
+      "www.law.go.kr/법령/상가건물임대차보호법",
+      "정상"
+    ],
+    [
+      "woospik.tistory.com",
+      "정상"
+    ],
+    [
+      "www.applyhome.co.kr",
+      "조회 환경에서 404, 재확인 필요"
+    ],
+    [
+      "apply.lh.or.kr",
+      "공식 청약 화면으로 연결 경로 수정"
+    ],
+    [
+      "www.hf.go.kr",
+      "정상 리디렉션"
+    ],
+    [
+      "nhuf.molit.go.kr",
+      "직접 접속 미확인"
+    ]
+  ],
+  "unverified": "동탄 영업상태는 현행 등록원장 개별 회신 미확보. 화성시 자율점검 및 국토부 자료 재제공 목록만 대조.",
+  "offices": [
+    {
+      "id": "41590-2023-20054",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=2&q_rowPerPage=10",
+      "asOf": "2026-09-30",
+      "observed": [
+        "동탄역시범금강공인중개사사무소",
+        "청계동"
+      ]
+    },
+    {
+      "id": "41590-2021-20014",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=2&q_rowPerPage=10",
+      "asOf": "2026-09-30",
+      "observed": [
+        "동탄부자공인중개사사무소",
+        "경기도 화성시 동탄구 지산1길4-2,104호(영천동)"
+      ]
+    },
+    {
+      "id": "41590-2025-20136",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=2&q_rowPerPage=10",
+      "asOf": "2026-09-30",
+      "observed": [
+        "실리콘앨리 시티공인중개사사무소",
+        "경기도 화성시 동탄영천로150 , S동 145호(영천동"
+      ]
+    },
+    {
+      "id": "41590-2025-20134",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=2&q_rowPerPage=10",
+      "asOf": "2026-10-29",
+      "observed": [
+        "쁘띠린 공인중개사사무소",
+        "동탄구 석우동ㅡ"
+      ]
+    },
+    {
+      "id": "41590-2018-10094",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=2&q_rowPerPage=10",
+      "asOf": "2026-10-28",
+      "observed": [
+        "서동탄공인중개사사무소",
+        "화성시 남여울3길3, 107호(능동)"
+      ],
+      "change": "법정동 확인"
+    },
+    {
+      "id": "41590-2021-20248",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do",
+      "asOf": "2026-10-30",
+      "observed": [
+        "동탄역유림프라임 공인중개사사무소",
+        "여울동"
+      ]
+    },
+    {
+      "id": "41597-2026-00031",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=115",
+      "asOf": "2026-06-26",
+      "observed": [
+        "동탄단지내으뜸공인중개사사무소",
+        "경기도 화성시 동탄구 동탄대로24길117, 동탄파크자이 단지상가23호"
+      ]
+    },
+    {
+      "id": "41590-2022-20137",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC",
+      "nameAddressMatch": true
+    },
+    {
+      "id": "41590-2020-20092",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC",
+      "nameAddressMatch": true
+    },
+    {
+      "id": "41590-2017-10398",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC",
+      "nameAddressMatch": true
+    },
+    {
+      "id": "41590-2023-20177",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC",
+      "nameAddressMatch": true
+    },
+    {
+      "id": "41590-2023-20180",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC",
+      "nameAddressMatch": true
+    },
+    {
+      "id": "41597-2026-00069",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC",
+      "nameAddressMatch": true
+    },
+    {
+      "id": "41590-2018-20030",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC",
+      "nameAddressMatch": true
+    },
+    {
+      "id": "41590-2024-20029",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC",
+      "nameAddressMatch": true
+    },
+    {
+      "id": "41590-2024-20098",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC",
+      "nameAddressMatch": true
+    },
+    {
+      "id": "41590-2019-20028",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC",
+      "nameAddressMatch": true
+    },
+    {
+      "id": "41590-2023-20134",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC",
+      "nameAddressMatch": true
+    },
+    {
+      "id": "41597-2026-00090",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC",
+      "nameAddressMatch": true
+    },
+    {
+      "id": "41590-2024-20143",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC",
+      "nameAddressMatch": true
+    }
+  ]
+}

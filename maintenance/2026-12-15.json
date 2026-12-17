@@ -1,0 +1,548 @@
+{
+  "dateKST": "2026-12-15",
+  "baseVersion": 23,
+  "region": [
+    "전북",
+    "경북"
+  ],
+  "items": [
+    {
+      "id": "DIR-1215-01",
+      "category": 6,
+      "name": "전주지방법원·대구지방법원 등기소 관할 안내",
+      "url": "https://jeonju.scourt.go.kr/jibubmgr/regofficeinfo/Regofficeinfo.work",
+      "source": "https://jeonju.scourt.go.kr/jibubmgr/regofficeinfo/Regofficeinfo.work",
+      "service": "전주지방법원 관내 등기소와 대구지방법원 포항지원 등기과의 관할·위치 확인",
+      "classification": [
+        "등기소 관할",
+        [
+          "전북",
+          "경북"
+        ],
+        [
+          "전주",
+          "완주",
+          "익산",
+          "김제",
+          "진안",
+          "무주",
+          "장수",
+          "임실",
+          "순창",
+          "고창",
+          "부안",
+          "포항"
+        ]
+      ]
+    },
+    {
+      "id": "DIR-1215-02",
+      "category": 4,
+      "name": "전북신용보증재단 보증상담",
+      "url": "https://www.jbcredit.or.kr/site/menu/MENU_000000000000215",
+      "source": "https://www.jbcredit.or.kr/site/menu/MENU_000000000000215",
+      "service": "사업장 관할 지점의 방문 상담과 보증드림 예약·변경 안내",
+      "classification": [
+        "사업자 보증",
+        [
+          "전북"
+        ]
+      ]
+    },
+    {
+      "id": "DIR-1215-03",
+      "category": 4,
+      "name": "경북신용보증재단 보증상담 예약",
+      "url": "https://gbsinbo.co.kr/reserve/main",
+      "source": "https://gbsinbo.co.kr/reserve/main",
+      "service": "경북 사업자의 신용보증 상담 지점과 방문 일정 예약",
+      "classification": [
+        "사업자 보증",
+        [
+          "경북"
+        ]
+      ]
+    },
+    {
+      "id": "DIR-1215-04",
+      "category": 11,
+      "name": "전북 건축사회 건축사 검색",
+      "url": "https://jbkira.kira.or.kr/memfind/main.do",
+      "source": "https://jbkira.kira.or.kr/memfind/main.do",
+      "service": "사무소명 또는 건축사명으로 전북 지역 건축사 검색",
+      "classification": [
+        "건축사 찾기",
+        [
+          "전북"
+        ]
+      ]
+    },
+    {
+      "id": "DIR-1215-05",
+      "category": 11,
+      "name": "경상북도건축사회 건축사 검색",
+      "url": "https://kkba.kira.or.kr/memfind/main.do",
+      "source": "https://kkba.kira.or.kr/memfind/main.do",
+      "service": "경북 지역 건축사명과 건축사사무소 검색",
+      "classification": [
+        "건축사 찾기",
+        [
+          "경북"
+        ]
+      ]
+    },
+    {
+      "id": "DIR-1215-06",
+      "category": 5,
+      "name": "전주시 마을세무사",
+      "url": "https://www.jeonju.go.kr/index.9is?contentUid=ff8080818990c349018b041ab41d3b31",
+      "source": "https://www.jeonju.go.kr/index.9is?contentUid=ff8080818990c349018b041ab41d3b31",
+      "service": "전주시 담당 지역별 세무사와 주민 세무상담 이용 방법",
+      "classification": [
+        "세무 상담",
+        [
+          "전북"
+        ],
+        "전주"
+      ]
+    },
+    {
+      "id": "DIR-1215-07",
+      "category": 5,
+      "name": "경상북도 마을세무사 찾기",
+      "url": "https://www.gb.go.kr/page/12103/11289.do",
+      "source": "https://www.gb.go.kr/page/12103/11289.do",
+      "service": "경북 지역별 마을세무사와 상담 창구 확인",
+      "classification": [
+        "세무 상담",
+        [
+          "경북"
+        ]
+      ]
+    },
+    {
+      "id": "DIR-1215-08",
+      "category": 13,
+      "name": "경상북도 무료 법률상담",
+      "url": "https://www.gb.go.kr/page/10246/10086.do",
+      "source": "https://www.gb.go.kr/page/10246/10086.do",
+      "service": "도민·도내 사업자 등의 대면·서면상담과 신청서 안내",
+      "classification": [
+        "전문가 상담",
+        [
+          "경북"
+        ]
+      ]
+    },
+    {
+      "id": "DIR-1215-09",
+      "category": 17,
+      "name": "전주시 주거복지센터",
+      "url": "https://www.jeonju.go.kr/index.9is?contentUid=ff8080818990c349018b041ac5893bbe",
+      "source": "https://www.jeonju.go.kr/index.9is?contentUid=ff8080818990c349018b041ac5893bbe",
+      "service": "주택임대차 상담과 위기가구 긴급주거 연계, 전화·방문 상담",
+      "classification": [
+        "주거복지 상담",
+        [
+          "전북"
+        ],
+        "전주"
+      ]
+    },
+    {
+      "id": "DIR-1215-10",
+      "category": 17,
+      "name": "경상북도 주거복지시스템",
+      "url": "https://gbhome.kr/",
+      "source": "https://gbhome.kr/",
+      "service": "신혼부부 임차보증금 이자지원·월세지원의 공고 및 신청 경로",
+      "classification": [
+        "주거지원 신청",
+        [
+          "경북"
+        ]
+      ]
+    },
+    {
+      "id": "DIR-1215-11",
+      "category": 9,
+      "name": "전주시 생활지리정보",
+      "url": "https://map.jeonju.go.kr/map",
+      "source": "https://map.jeonju.go.kr/map",
+      "service": "주소·명칭 검색, 항공사진과 생활·상권 지도 열람",
+      "classification": [
+        "생활지도",
+        [
+          "전북"
+        ],
+        "전주"
+      ]
+    },
+    {
+      "id": "DIR-1215-12",
+      "category": 15,
+      "name": "전주시 중개업소 현황 OpenAPI",
+      "url": "https://www.data.go.kr/data/15012185/openapi.do",
+      "source": "https://www.data.go.kr/data/15012185/openapi.do",
+      "service": "개발자용 전주시 중개업소 자료 요청·응답 명세. 개별 영업상태는 별도 확인",
+      "classification": [
+        "공공데이터 API",
+        [
+          "전북"
+        ],
+        "전주"
+      ]
+    },
+    {
+      "id": "DIR-1215-13",
+      "category": 26,
+      "name": "전북도민일보",
+      "url": "https://www.domin.co.kr/",
+      "source": "https://www.domin.co.kr/",
+      "service": "전북 시군별 사회·경제·생활 뉴스",
+      "classification": [
+        "지역신문",
+        [
+          "전북"
+        ]
+      ]
+    },
+    {
+      "id": "DIR-1215-14",
+      "category": 26,
+      "name": "경북일보",
+      "url": "https://www.kyongbuk.co.kr/",
+      "source": "https://www.kyongbuk.co.kr/",
+      "service": "대구·경북 지역별 뉴스와 경제 보도",
+      "classification": [
+        "지역신문",
+        [
+          "경북",
+          "대구"
+        ]
+      ]
+    },
+    {
+      "id": "DIR-1215-15",
+      "category": 26,
+      "name": "전주MBC 뉴스",
+      "url": "https://www.jmbc.co.kr/news",
+      "source": "https://www.jmbc.co.kr/news",
+      "service": "전북 지역 방송 뉴스와 뉴스데스크 보도",
+      "classification": [
+        "지역방송",
+        [
+          "전북"
+        ],
+        "전주"
+      ]
+    },
+    {
+      "id": "DIR-1215-16",
+      "category": 26,
+      "name": "안동MBC 뉴스",
+      "url": "https://andongmbc.co.kr/main/news/news.php",
+      "source": "https://andongmbc.co.kr/main/news/news.php",
+      "service": "안동·영주 등 경북 북부의 지역 뉴스",
+      "classification": [
+        "지역방송",
+        [
+          "경북"
+        ],
+        [
+          "안동",
+          "영주"
+        ]
+      ]
+    },
+    {
+      "id": "DIR-1215-17",
+      "category": 26,
+      "name": "포항MBC",
+      "url": "https://www.phmbc.co.kr/",
+      "source": "https://www.phmbc.co.kr/",
+      "service": "포항을 비롯한 경북 동해안 지역 뉴스와 방송",
+      "classification": [
+        "지역방송",
+        [
+          "경북"
+        ],
+        "포항"
+      ]
+    },
+    {
+      "id": "DIR-1215-18",
+      "category": 18,
+      "name": "익산시도시관리공단 체육시설 대관",
+      "url": "https://www.iksancmc.or.kr/index.iksan?facltId=FC0000003&menuCd=DOM_000000107002001000",
+      "source": "https://www.iksancmc.or.kr/index.iksan?facltId=FC0000003&menuCd=DOM_000000107002001000",
+      "service": "서부권역 다목적체육관 월별 일정과 대관 신청. 다른 시설은 통합예약에서 선택",
+      "classification": [
+        "공공시설 예약",
+        [
+          "전북"
+        ],
+        "익산"
+      ]
+    },
+    {
+      "id": "DIR-1215-19",
+      "category": 18,
+      "name": "경주공공서비스예약",
+      "url": "https://www.gyeongju.go.kr/reserve/index.jsp",
+      "source": "https://www.gyeongju.go.kr/reserve/index.jsp",
+      "service": "경주시 시설 대관과 교육·체험 프로그램 검색 및 신청",
+      "classification": [
+        "공공시설 예약",
+        [
+          "경북"
+        ],
+        "경주"
+      ]
+    },
+    {
+      "id": "DIR-1215-20",
+      "category": 25,
+      "name": "경상북도교육청정보센터 소장자료 검색",
+      "url": "https://www.gbelib.kr/geic/intro/search/index.do?menu_idx=129",
+      "source": "https://www.gbelib.kr/geic/intro/search/index.do?menu_idx=129",
+      "service": "경산 정보센터의 도서와 소장자료 검색",
+      "classification": [
+        "도서관",
+        [
+          "경북"
+        ],
+        "경산"
+      ]
+    },
+    {
+      "id": "DIR-1215-21",
+      "category": 24,
+      "name": "국립운장산자연휴양림",
+      "url": "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0194",
+      "source": "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0194",
+      "service": "전북 진안군 · 산림청 숙박시설·객실 이용안내와 날짜별 예약",
+      "classification": [
+        "숲속숙소",
+        [
+          "전북"
+        ],
+        "진안"
+      ]
+    },
+    {
+      "id": "DIR-1215-22",
+      "category": 24,
+      "name": "국립청옥산자연휴양림",
+      "url": "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0183",
+      "source": "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0183",
+      "service": "경북 봉화군 · 산림청 휴양림 숙박시설과 야영장 예약",
+      "classification": [
+        "숲속숙소",
+        [
+          "경북"
+        ],
+        "봉화"
+      ]
+    },
+    {
+      "id": "DIR-1215-23",
+      "category": 24,
+      "name": "라한호텔 전주",
+      "url": "https://www.lahanhotels.com/jeonju/ko/hotel/hotelIntroduce.do",
+      "source": "https://www.lahanhotels.com/jeonju/ko/hotel/hotelIntroduce.do",
+      "service": "전북 전주 · 운영사 객실 안내와 직접 예약",
+      "classification": [
+        "호텔",
+        [
+          "전북"
+        ],
+        "전주"
+      ]
+    },
+    {
+      "id": "DIR-1215-24",
+      "category": 24,
+      "name": "라한셀렉트 경주",
+      "url": "https://www.lahanhotels.com/gyeongju/ko/hotel/hotelIntroduce.do",
+      "source": "https://www.lahanhotels.com/gyeongju/ko/hotel/hotelIntroduce.do",
+      "service": "경북 경주 · 운영사 객실 안내와 직접 예약",
+      "classification": [
+        "호텔",
+        [
+          "경북"
+        ],
+        "경주"
+      ]
+    },
+    {
+      "id": "DIR-1215-25",
+      "category": 24,
+      "name": "라한호텔 포항",
+      "url": "https://www.lahanhotels.com/pohang/ko/hotel/hotelIntroduce.do",
+      "source": "https://www.lahanhotels.com/pohang/ko/hotel/hotelIntroduce.do",
+      "service": "경북 포항 · 운영사 객실 안내와 직접 예약",
+      "classification": [
+        "호텔",
+        [
+          "경북"
+        ],
+        "포항"
+      ]
+    },
+    {
+      "id": "DIR-1215-26",
+      "category": 7,
+      "name": "새만금개발청 산업단지 입주지원",
+      "url": "https://www.saemangeum.go.kr/sda/content.do?key=2308228215587",
+      "source": "https://www.saemangeum.go.kr/sda/content.do?key=2308228215587",
+      "service": "새만금 국가산업단지 입주계약·토지사용허가 신청서와 단계별 담당 창구",
+      "classification": [
+        "산업단지 입주",
+        [
+          "전북"
+        ],
+        "군산"
+      ]
+    }
+  ],
+  "updated": {
+    "DIR-C016": [
+      "https://apply.jbdc.co.kr/",
+      "https://www.jbdc.co.kr/notice/notice.do?bbsId=BBSMSTR_000000000011&bbsgubun=3&mode=view&nttId=16140"
+    ],
+    "DIR-V10-090": [
+      "https://adrhome.reb.or.kr/adrhome/reb/contact/contact.do?Key=10605000000002022101718"
+    ]
+  },
+  "existing": [
+    [
+      "DIR-1214-01",
+      "대출·금융 / 사업자 보증",
+      "부산신용보증재단 보증상담 예약",
+      "https://busansinbo.or.kr/portal/consult/consult01.do?mid=0207000000",
+      "본문 확인"
+    ],
+    [
+      "DIR-1214-02",
+      "대출·금융 / 금융복지 상담",
+      "부산신용보증재단 금융복지컨설팅",
+      "https://www.busansinbo.or.kr/finance/contents.do?mid=0100000000",
+      "본문 확인"
+    ],
+    [
+      "DIR-1214-03",
+      "세금·공시가격 / 지방세",
+      "부산광역시 사이버지방세청",
+      "https://etax.busan.go.kr",
+      "본문 확인"
+    ],
+    [
+      "DIR-1214-04",
+      "세금·공시가격 / 세무 상담",
+      "부산광역시 마을세무사 찾기",
+      "https://www.busan.go.kr/ghopen17?bbsNo=10",
+      "조회 보류"
+    ],
+    [
+      "DIR-1214-05",
+      "세금·공시가격 / 개별공시지가",
+      "대구 일사편리 개별공시지가 열람",
+      "https://kras.daegu.go.kr/land_info/info/landprice/landprice.do",
+      "본문 확인"
+    ],
+    [
+      "DIR-1214-06",
+      "건축·인허가 / 건축사 찾기",
+      "부산광역시건축사회 건축사 검색",
+      "https://bira.kira.or.kr/memfind/main.do",
+      "본문 확인"
+    ],
+    [
+      "DIR-1214-07",
+      "건축·인허가 / 건축사 찾기",
+      "대구광역시건축사회 건축사 검색",
+      "https://diora.kira.or.kr/memfind/main.do",
+      "본문 확인"
+    ],
+    [
+      "DIR-1214-08",
+      "토지·개발 / 도시계획 열람",
+      "부산 도시계획 아고라",
+      "https://www.busan.go.kr/depart/agora",
+      "조회 보류"
+    ],
+    [
+      "DIR-1214-09",
+      "주거복지·관리 / 주거복지 상담",
+      "부산광역시 주거복지센터",
+      "https://www.busan.go.kr/housing/ko/pages/residential_welfare.php",
+      "조회 보류"
+    ],
+    [
+      "DIR-1214-10",
+      "주거복지·관리 / 청년 주거지원",
+      "부산청년플랫폼",
+      "https://young.busan.go.kr/index",
+      "본문 확인"
+    ],
+    [
+      "DIR-1214-11",
+      "주택 임대차 / 전세피해 상담",
+      "부산광역시 전세피해지원",
+      "https://www.busan.go.kr/depart/charterdamage001",
+      "조회 보류"
+    ],
+    [
+      "DIR-1214-12",
+      "법무사·전문가 / 전문가 상담",
+      "대구회생법원 사법접근센터",
+      "https://dgb.scourt.go.kr/dgb/guide/guide_03/index1.html",
+      "본문 확인"
+    ]
+  ],
+  "officeRecordKeys": [
+    "41590-2021-20182",
+    "41590-2021-20162",
+    "41590-2023-20172",
+    "가3629-1739",
+    "41590-2024-20140",
+    "41590-2024-20175",
+    "41590-2024-20108",
+    "41590-2024-20025",
+    "41590-2018-10021",
+    "41590-2021-20263",
+    "41590-2023-20220",
+    "41597-2026-00061",
+    "41590-2020-20017",
+    "41590-2017-10429",
+    "41590-2025-20123",
+    "41590-2023-20117",
+    "41590-2025-20009",
+    "41590-2022-20038",
+    "41590-2017-10189",
+    "41590-2018-10070"
+  ],
+  "officeCurrentStatusVerified": 0,
+  "officeSource": "https://www.hscity.go.kr/www/partInfo/houseEstate/estatesearch.jsp",
+  "held": [
+    "전북일보",
+    "포항시립도서관",
+    "전주시립도서관",
+    "경북도서관",
+    "전북교육청 전주학생교육문화관",
+    "JTV 전주방송",
+    "군산 예약",
+    "전북도 마을세무사 명단",
+    "NH농협은행",
+    "광주은행",
+    "KB증권",
+    "NH투자증권",
+    "삼성증권",
+    "메리츠증권",
+    "대신증권",
+    "교보증권",
+    "대구도시개발공사 청약"
+  ],
+  "next": "충북·충남 공공예약 및 실거래·경매·금융 보류 경로"
+}

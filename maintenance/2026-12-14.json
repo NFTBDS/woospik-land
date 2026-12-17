@@ -1,0 +1,432 @@
+{
+  "dateKST": "2026-12-14",
+  "base": "v22",
+  "region": [
+    "부산",
+    "대구"
+  ],
+  "items": [
+    {
+      "id": "DIR-1214-01",
+      "name": "부산신용보증재단 보증상담 예약",
+      "url": "https://busansinbo.or.kr/portal/consult/consult01.do?mid=0207000000",
+      "source": "https://busansinbo.or.kr/portal/consult/consult01.do?mid=0207000000",
+      "previous": "미등록",
+      "scope": [
+        "사업자 보증",
+        [
+          "부산"
+        ]
+      ],
+      "service": "부산 사업자의 보증 상담 방문 예약과 예약내역 조회"
+    },
+    {
+      "id": "DIR-1214-02",
+      "name": "부산신용보증재단 금융복지컨설팅",
+      "url": "https://www.busansinbo.or.kr/finance/contents.do?mid=0100000000",
+      "source": "https://www.busansinbo.or.kr/finance/contents.do?mid=0100000000",
+      "previous": "미등록",
+      "scope": [
+        "금융복지 상담",
+        [
+          "부산"
+        ]
+      ],
+      "service": "폐업 예정·신용위기 소상공인의 재무상담과 채무조정 상담 신청"
+    },
+    {
+      "id": "DIR-1214-03",
+      "name": "부산광역시 사이버지방세청",
+      "url": "https://etax.busan.go.kr",
+      "source": "https://etax.busan.go.kr",
+      "previous": "미등록",
+      "scope": [
+        "지방세",
+        [
+          "부산"
+        ]
+      ],
+      "service": "시가표준액 결정사항·세무민원 서식 확인. 지방세 납부는 위택스로 연결"
+    },
+    {
+      "id": "DIR-1214-04",
+      "name": "부산광역시 마을세무사 찾기",
+      "url": "https://www.busan.go.kr/ghopen17?bbsNo=10",
+      "source": "https://www.busan.go.kr/ghopen17?bbsNo=10",
+      "previous": "미등록",
+      "scope": [
+        "세무 상담",
+        [
+          "부산"
+        ]
+      ],
+      "service": "구·군과 담당 읍면동별 세무사 연락처 및 주민 상담 방법"
+    },
+    {
+      "id": "DIR-1214-05",
+      "name": "대구 일사편리 개별공시지가 열람",
+      "url": "https://kras.daegu.go.kr/land_info/info/landprice/landprice.do",
+      "source": "https://kras.daegu.go.kr/land_info/info/landprice/landprice.do",
+      "previous": "미등록",
+      "scope": [
+        "개별공시지가",
+        [
+          "대구"
+        ]
+      ],
+      "service": "주소로 필지별 개별공시지가를 찾는 대구시 조회 화면"
+    },
+    {
+      "id": "DIR-1214-06",
+      "name": "부산광역시건축사회 건축사 검색",
+      "url": "https://bira.kira.or.kr/memfind/main.do",
+      "source": "https://bira.kira.or.kr/memfind/main.do",
+      "previous": "미등록",
+      "scope": [
+        "건축사 찾기",
+        [
+          "부산"
+        ]
+      ],
+      "service": "부산 지역 건축사를 사무소명과 건축사명으로 검색"
+    },
+    {
+      "id": "DIR-1214-07",
+      "name": "대구광역시건축사회 건축사 검색",
+      "url": "https://diora.kira.or.kr/memfind/main.do",
+      "source": "https://diora.kira.or.kr/memfind/main.do",
+      "previous": "미등록",
+      "scope": [
+        "건축사 찾기",
+        [
+          "대구"
+        ]
+      ],
+      "service": "대구 지역 건축사를 사무소명과 건축사명으로 검색"
+    },
+    {
+      "id": "DIR-1214-08",
+      "name": "부산 도시계획 아고라",
+      "url": "https://www.busan.go.kr/depart/agora",
+      "source": "https://www.busan.go.kr/depart/agora",
+      "previous": "미등록",
+      "scope": [
+        "도시계획 열람",
+        [
+          "부산"
+        ]
+      ],
+      "service": "지구단위계획과 도시관리계획 결정고시·열람공고 검색"
+    },
+    {
+      "id": "DIR-1214-09",
+      "name": "부산광역시 주거복지센터",
+      "url": "https://www.busan.go.kr/housing/ko/pages/residential_welfare.php",
+      "source": "https://www.busan.go.kr/housing/ko/pages/residential_welfare.php",
+      "previous": "미등록",
+      "scope": [
+        "주거복지 상담",
+        [
+          "부산"
+        ]
+      ],
+      "service": "주거취약 가구의 권역별 주거상담 창구와 이용 방법"
+    },
+    {
+      "id": "DIR-1214-10",
+      "name": "부산청년플랫폼",
+      "url": "https://young.busan.go.kr/index",
+      "source": "https://young.busan.go.kr/index",
+      "previous": "미등록",
+      "scope": [
+        "청년 주거지원",
+        [
+          "부산"
+        ]
+      ],
+      "service": "청년 주거지원 모집공고와 일자리·생활 사업 검색"
+    },
+    {
+      "id": "DIR-1214-11",
+      "name": "부산광역시 전세피해지원",
+      "url": "https://www.busan.go.kr/depart/charterdamage001",
+      "source": "https://www.busan.go.kr/depart/charterdamage001",
+      "previous": "미등록",
+      "scope": [
+        "전세피해 상담",
+        [
+          "부산"
+        ]
+      ],
+      "service": "전세 피해 상담창구와 금융·주거지원 공고 확인"
+    },
+    {
+      "id": "DIR-1214-12",
+      "name": "대구회생법원 사법접근센터",
+      "url": "https://dgb.scourt.go.kr/dgb/guide/guide_03/index1.html",
+      "source": "https://dgb.scourt.go.kr/dgb/guide/guide_03/index1.html",
+      "previous": "미등록",
+      "scope": [
+        "전문가 상담",
+        [
+          "대구"
+        ]
+      ],
+      "service": "등기·경매·임대차·회생 상담기관과 업무별 예약 경로"
+    },
+    {
+      "id": "DIR-1214-13",
+      "name": "부산광역시 도서관포털",
+      "url": "https://library.busan.go.kr/portal/index.do",
+      "source": "https://library.busan.go.kr/portal/index.do",
+      "previous": "미등록",
+      "scope": [
+        "도서관",
+        [
+          "부산"
+        ]
+      ],
+      "service": "부산 지역 도서관 찾기와 도서관 서비스 검색"
+    },
+    {
+      "id": "DIR-1214-14",
+      "name": "대구도서관",
+      "url": "https://library.daegu.go.kr/dglib/index.do",
+      "source": "https://library.daegu.go.kr/dglib/index.do",
+      "previous": "미등록",
+      "scope": [
+        "도서관",
+        [
+          "대구"
+        ]
+      ],
+      "service": "소장자료와 프로그램·전시를 찾아보는 대구 대표도서관"
+    },
+    {
+      "id": "DIR-1214-15",
+      "name": "국제신문",
+      "url": "https://www.kookje.co.kr",
+      "source": "https://www.kookje.co.kr",
+      "previous": "미등록",
+      "scope": [
+        "지역신문",
+        [
+          "부산"
+        ]
+      ],
+      "service": "부산을 중심으로 지역 경제·사회와 현안 보도"
+    },
+    {
+      "id": "DIR-1214-16",
+      "name": "영남일보",
+      "url": "https://www.yeongnam.com/web/",
+      "source": "https://www.yeongnam.com/web/",
+      "previous": "미등록",
+      "scope": [
+        "지역신문",
+        [
+          "대구",
+          "경북"
+        ]
+      ],
+      "service": "대구·경북 지역별 기사와 경제·생활 뉴스"
+    },
+    {
+      "id": "DIR-1214-17",
+      "name": "부산MBC",
+      "url": "https://busanmbc.co.kr/",
+      "source": "https://busanmbc.co.kr/",
+      "previous": "미등록",
+      "scope": [
+        "지역방송",
+        [
+          "부산"
+        ]
+      ],
+      "service": "부산 지역 최신뉴스와 뉴스데스크 다시보기"
+    },
+    {
+      "id": "DIR-1214-18",
+      "name": "대구MBC",
+      "url": "https://dgmbc.com",
+      "source": "https://dgmbc.com",
+      "previous": "미등록",
+      "scope": [
+        "지역방송",
+        [
+          "대구",
+          "경북"
+        ]
+      ],
+      "service": "대구·경북 지역 뉴스와 방송 보도"
+    },
+    {
+      "id": "DIR-1214-19",
+      "name": "국립달음산자연휴양림",
+      "url": "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0202",
+      "source": "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0202",
+      "previous": "미등록",
+      "scope": [
+        "숲속숙소",
+        [
+          "부산"
+        ],
+        "기장군"
+      ],
+      "service": "부산 기장군 · 휴양림 객실·예약 일정과 운영 공지"
+    },
+    {
+      "id": "DIR-1214-20",
+      "name": "화원자연휴양림",
+      "url": "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030094",
+      "source": "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030094",
+      "previous": "미등록",
+      "scope": [
+        "숲속숙소",
+        [
+          "대구"
+        ],
+        "달성군"
+      ],
+      "service": "대구 달성군 · 숙박시설과 날짜별 예약·운영 공지"
+    },
+    {
+      "id": "DIR-1214-21",
+      "name": "비슬산자연휴양림",
+      "url": "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030093",
+      "source": "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030093",
+      "previous": "미등록",
+      "scope": [
+        "숲속숙소",
+        [
+          "대구"
+        ],
+        "달성군"
+      ],
+      "service": "대구 달성군 · 숙박·야영시설의 예약 일정과 이용 공지"
+    },
+    {
+      "id": "DIR-1214-22",
+      "name": "한국투자증권",
+      "url": "https://securities.koreainvestment.com/main/customer/guide/branch/branch.jsp",
+      "source": "https://securities.koreainvestment.com/main/customer/guide/branch/branch.jsp",
+      "previous": "미등록",
+      "scope": [
+        "증권사"
+      ],
+      "service": "전국 영업점의 주소·연락처·약도와 업무 이용시간 확인"
+    }
+  ],
+  "existing": [
+    [
+      "DIR-1213-01",
+      "주거복지·관리 / 집합건물 관리",
+      "서울시 집합건물 통합정보마당",
+      "https://openab.seoul.go.kr/wooriapt/wooriaptMain.do"
+    ],
+    [
+      "DIR-1213-02",
+      "상가 임대차 / 임대차 분쟁상담",
+      "인천시 상가임대차 분쟁상담",
+      "https://www.incheon.go.kr/IC030208"
+    ],
+    [
+      "DIR-1213-03",
+      "대출·금융 / 사업자 보증",
+      "인천신용보증재단 보증상담 예약",
+      "https://www.icsinbo.or.kr/"
+    ],
+    [
+      "DIR-1213-04",
+      "주택 임대차 / 전세피해 상담",
+      "인천 전세피해지원센터",
+      "https://www.incheon.go.kr/housing/hou040101"
+    ],
+    [
+      "DIR-1213-05",
+      "경매·공매 / 신탁부동산 공매",
+      "코람코자산신탁 공매정보",
+      "https://www.koramco.com/ko/pubsaleList"
+    ],
+    [
+      "DIR-1213-06",
+      "경매·공매 / 신탁부동산 공매",
+      "우리자산신탁 공매공고",
+      "https://www.wooriat.com/item/vendue/list"
+    ],
+    [
+      "DIR-1213-07",
+      "경매·공매 / 신탁부동산 공매",
+      "코리아신탁 공매물건",
+      "https://www.ktrust.co.kr/?pages=thing&subs=thing02"
+    ],
+    [
+      "DIR-1213-08",
+      "법무사·전문가 / 전문가 상담",
+      "서울시 시민법률상담",
+      "https://legal.seoul.go.kr/legal/front/page/counsel.html?pAct=main"
+    ],
+    [
+      "DIR-1213-09",
+      "주거복지·관리 / 주거복지 상담",
+      "서울주거상담",
+      "https://www.seoulhousing.kr/"
+    ],
+    [
+      "DIR-1213-10",
+      "시세·실거래가 / 단지 시세",
+      "한국부동산원 부동산테크",
+      "https://www.rtech.or.kr/portal/main/indexPage.do"
+    ],
+    [
+      "DIR-1213-11",
+      "대출·금융 / 금융복지 상담",
+      "서울금융복지상담센터",
+      "https://youth.seoul.go.kr/content.do?key=2310100073"
+    ],
+    [
+      "DIR-1213-12",
+      "상권·창업 / 소상공인 지원사업",
+      "인천 소상공인 성장대로",
+      "https://www.icsp.or.kr/main/bsns/ancm/list.do"
+    ]
+  ],
+  "officeRegisterComparison": [
+    "41590-2024-20190",
+    "41590-2018-10175",
+    "41590-2023-20071",
+    "41590-2024-20050",
+    "41590-2023-20097",
+    "41590-2023-20143",
+    "41590-2020-20163",
+    "41590-2022-20114",
+    "41590-2024-20075",
+    "41590-2018-10017",
+    "41590-2022-20163",
+    "41590-2019-20209",
+    "41590-2021-20147",
+    "41590-2015-10098",
+    "41590-2019-20140",
+    "41590-2023-20156",
+    "41590-2020-20174",
+    "41590-2023-20217",
+    "41590-2021-20237",
+    "41590-2023-20121"
+  ],
+  "officeStatusConfirmed": 0,
+  "officeSource": "https://www.data.go.kr/data/15063946/fileData.do",
+  "officeEvidenceLimit": "지역별 집계자료로 개별 상태 확정 불가",
+  "pending": [
+    "부산 일사편리 두 가격 입력 화면 확인, 브라우저 HTTP/2 연결 오류로 가격 결과 검증 보류",
+    "대구 2030 계획은 2026-04-30 고시 첨부 목록 확인, 최신 첨부 원문 검증 보류",
+    "대구도시개발공사 청약·대구신용보증재단·부산/대구 통합예약·부산박물관·대구미술관은 이용 본문 보류",
+    "NH농협은행·광주은행·KB증권·NH투자증권·삼성증권·메리츠증권·대신증권·교보증권 공식 목적지 본문 보류"
+  ],
+  "duplicates": [
+    "BMC청약",
+    "부산정비사업",
+    "부산일보",
+    "매일신문"
+  ],
+  "next": "전북·경북, 등기·권리분석 및 청약·분양 우선"
+}

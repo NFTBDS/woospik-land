@@ -1,0 +1,451 @@
+{
+  "dateKST": "2026-12-09",
+  "base": "d1abf6875302849a9676615b752450de4840ef28",
+  "services": [
+    [
+      18,
+      "전남광주통합특별시청",
+      "통합시 전역 전자민원과 민원편람 조회",
+      "www.jeonnam-gwangju.go.kr",
+      "지자체 민원",
+      [
+        "전남",
+        "광주"
+      ]
+    ],
+    [
+      3,
+      "전남개발공사 분양공고",
+      "전남권 공사 공급 토지·주택 분양공고 검색",
+      "www.jndc.co.kr/web/main/bbs/parcelout",
+      "공공 공급공고",
+      [
+        "전남"
+      ]
+    ],
+    [
+      17,
+      "광주주거복지포털 입주자모집공고",
+      "종전 광주권 공공임대 입주자 모집공고 조회",
+      "xn--v69aylw70b3vla29io83afif.kr/pubRantal/pubRantalSch.do",
+      "공공임대 모집",
+      [
+        "광주"
+      ]
+    ],
+    [
+      18,
+      "광양시청 통합예약",
+      "광양시 시설 대관·프로그램 통합예약. 체육시설별 신청 경로 확인",
+      "gwangyang.go.kr/reserve",
+      "공공시설 예약",
+      [
+        "전남"
+      ],
+      "광양"
+    ],
+    [
+      18,
+      "광주광역시체육회 시설 대관",
+      "시설별 위치·대관 방법 조회",
+      "www.gwangjusportsinfo.org/space/space_view/1",
+      "공공시설 예약",
+      [
+        "광주"
+      ]
+    ],
+    [
+      26,
+      "순천광장신문",
+      "순천시 지역정책과 생활 기사 검색",
+      "www.agoranews.kr",
+      "지역신문",
+      [
+        "전남"
+      ],
+      "순천"
+    ],
+    [
+      26,
+      "목포MBC 뉴스데스크",
+      "목포와 전남 서남권 방송뉴스 다시보기",
+      "www.mpmbc.co.kr/NewsDesk",
+      "지역방송",
+      [
+        "전남"
+      ],
+      "목포"
+    ],
+    [
+      26,
+      "여수MBC 뉴스데스크",
+      "여수와 전남 동부권 방송뉴스 다시보기",
+      "ysmbc.co.kr/NewsDesk",
+      "지역방송",
+      [
+        "전남"
+      ],
+      "여수"
+    ],
+    [
+      8,
+      "국민참여입법센터",
+      "법제처 정부·자치 입법예고 열람 및 의견 제출",
+      "opinion.lawmaking.go.kr",
+      "입법예고"
+    ],
+    [
+      8,
+      "법제처 법령해석례 검색",
+      "국가법령정보센터에서 질의별 법령해석례 원문 검색",
+      "www.law.go.kr/LSW/expcSc.do?menuId=7",
+      "법령해석"
+    ],
+    [
+      5,
+      "행정안전부 지역별 지방세 현황 API",
+      "지역별 지방세 예산·증감 통계 조회",
+      "www.data.go.kr/data/15107402/openapi.do",
+      "지방세 통계 API"
+    ],
+    [
+      5,
+      "지방재정365 세목별 세수신장률 API",
+      "취득세·재산세 등 세목별 수납액 증감률 조회",
+      "www.data.go.kr/data/15138855/openapi.do",
+      "지방세 통계 API"
+    ],
+    [
+      4,
+      "전남신용보증재단",
+      "전남권 소기업·소상공인 신용보증 신청과 상담 예약",
+      "www.jnsinbo.or.kr/jnsinbo/intro.do",
+      "사업자 보증",
+      [
+        "전남"
+      ]
+    ],
+    [
+      4,
+      "광주신용보증재단 보증상담예약",
+      "광주권 사업자 보증 방문 상담 예약",
+      "www.gjsinbo.or.kr/?d=guarantee_reservation",
+      "사업자 보증",
+      [
+        "광주"
+      ]
+    ],
+    [
+      10,
+      "소상공인시장진흥공단 상가정보 API",
+      "업종·주소·좌표별 상가 점포 데이터 조회",
+      "www.data.go.kr/data/15012005/openapi.do",
+      "상권 데이터 API"
+    ],
+    [
+      10,
+      "한국조폐공사 지역사랑상품권 가맹점 API",
+      "지역사랑상품권 카드 가맹점 업종·주소·위치 조회",
+      "www.data.go.kr/data/15108279/openapi.do",
+      "상권 데이터 API"
+    ],
+    [
+      11,
+      "그린리모델링창조센터",
+      "국토안전관리원 그린리모델링 지원사업과 사업자 정보",
+      "www.greenremodeling.or.kr",
+      "녹색건축"
+    ],
+    [
+      11,
+      "국토교통부 건축HUB 건축물대장 API",
+      "건축물 층별개요·전유부·용도지역 등 속성 조회",
+      "www.data.go.kr/data/15134735/openapi.do",
+      "건축물 데이터 API"
+    ],
+    [
+      17,
+      "LH 분양임대공고문 조회 API",
+      "공공임대 등 유형·지역·상태별 공고 조회. 인증키 필요",
+      "www.data.go.kr/data/15058530/openapi.do",
+      "공공임대 데이터 API"
+    ],
+    [
+      18,
+      "정보공개포털",
+      "공공기관 정보공개 청구와 공개정보 검색",
+      "www.open.go.kr/com/main/mainView.do",
+      "정보공개"
+    ],
+    [
+      23,
+      "K-water MyWater 물정보포털",
+      "한국수자원공사 수자원·수돗물 정보 조회",
+      "www.water.or.kr",
+      "물환경"
+    ],
+    [
+      23,
+      "영산강홍수통제소 홍수정보",
+      "영산강 등 관할 수계의 홍수정보 제공 지점 조회",
+      "www.yeongsanriver.go.kr/flood/point.do?M=0303010000&S=S01",
+      "홍수정보",
+      [
+        "전남",
+        "광주"
+      ]
+    ],
+    [
+      24,
+      "소노캄 여수",
+      "전남 여수 · 소노인터내셔널 호텔 공식 객실 안내",
+      "www.sonohotelsresorts.com/yeosu",
+      "호텔",
+      [
+        "전남"
+      ],
+      "여수"
+    ]
+  ],
+  "existingLinks": [
+    {
+      "url": "https://www.easylaw.go.kr/",
+      "result": "페이지 제목만 확인",
+      "registered": true
+    },
+    {
+      "url": "https://www.bokjiro.go.kr",
+      "result": "접속 보류",
+      "registered": true
+    },
+    {
+      "url": "https://www.k-startup.go.kr/web",
+      "result": "서비스 화면 확인",
+      "registered": true
+    },
+    {
+      "url": "https://www.sbiz24.kr/",
+      "result": "서비스 화면 확인",
+      "registered": true
+    },
+    {
+      "url": "https://www.kosaf.go.kr/",
+      "result": "페이지 제목만 확인",
+      "registered": true
+    },
+    {
+      "url": "https://www.juso.go.kr/",
+      "result": "서비스 화면 확인",
+      "registered": true
+    },
+    {
+      "url": "https://www.applyhome.co.kr/",
+      "result": "페이지 제목만 확인",
+      "registered": true
+    },
+    {
+      "url": "https://www.realtyprice.kr/",
+      "result": "서비스 화면 확인",
+      "registered": true
+    },
+    {
+      "url": "https://www.wetax.go.kr/",
+      "result": "페이지 제목만 확인",
+      "registered": true
+    },
+    {
+      "url": "https://www.k-apt.go.kr/web/main/index.do",
+      "result": "서비스 화면 확인",
+      "registered": true
+    },
+    {
+      "url": "https://www.hometax.go.kr/",
+      "result": "페이지 제목만 확인",
+      "registered": true
+    },
+    {
+      "url": "https://www.eum.go.kr/",
+      "result": "페이지 제목만 확인",
+      "registered": true
+    }
+  ],
+  "financeDeferred": [
+    "www.kjbank.com",
+    "www.iprovest.com",
+    "home.imeritz.com",
+    "securities.koreainvestment.com",
+    "banking.nonghyup.com",
+    "www.samsungpop.com",
+    "www.daishin.com",
+    "www.nhqv.com",
+    "www.kbsec.com"
+  ],
+  "offices": [
+    {
+      "id": "41590-2026-20007",
+      "name": "나무공인중개사사무소",
+      "address": "동탄기흥로 447-20 1층 112호(여울동, 동탄역유퍼스트)",
+      "town": "여울동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41597-2026-00026",
+      "name": "동탄베스트공인중개사사무소",
+      "address": "동탄영천로 105 , B105호(영천동, 이든앤스페이스)",
+      "town": "영천동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41597-2026-00032",
+      "name": "동탄별부동산공인중개사사무소",
+      "address": "지산2길 4-2 , 101호(영천동)",
+      "town": "영천동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41597-2026-00064",
+      "name": "동탄부동산공인중개사사무소",
+      "address": "동탄공원로3길 10-3 103호 (반송동)",
+      "town": "반송동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41597-2026-00048",
+      "name": "동탄스마일공인중개사사무소",
+      "address": "동탄대로 706 1동 227호(영천동, 동탄IT밸리2)",
+      "town": "영천동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41597-2026-00029",
+      "name": "동탄신동금강공인중개사사무소",
+      "address": "동탄신리천로8길 46 금강펜테리움6차센트럴파크 근린생활시설1동 1-109호(신동)",
+      "town": "신동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41597-2026-00084",
+      "name": "동탄아이파크탑공인중개사사무소",
+      "address": "동탄반석로 193 상가동 114호 (반송동, 동탄시범한빛마을 동탄아이파크)",
+      "town": "반송동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41597-2026-00018",
+      "name": "동탄애살다공인중개사사무소",
+      "address": "동탄대로6길 84 상가동 104호(산척동, 동탄호수공원역 레이크시티)",
+      "town": "산척동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41597-2026-00085",
+      "name": "동탄여기공인중개사사무소",
+      "address": "동탄대로6길 9 115호 (산척동)",
+      "town": "산척동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41590-2021-20263",
+      "name": "동탄역바른공인중개사사무소",
+      "address": "동탄광역환승로 63 106동 148호(여울동, 동탄역 반도유보라 아이비파크 7.0)",
+      "town": "여울동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41597-2026-00061",
+      "name": "동탄역반도부동산 중개법인주식회사",
+      "address": "동탄기흥로 479-12 상가동D동 D- 109호 (여울동, 동탄역 반도유보라 아이비파크6.0)",
+      "town": "여울동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41597-2026-00010",
+      "name": "동탄역센트릭공인중개사사무소",
+      "address": "동탄감배산로 124-5 , 101동 112호(여울동, 힐스테이트동탄역센트릭)",
+      "town": "여울동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41597-2026-00074",
+      "name": "동탄역소유공인중개사사무소",
+      "address": "동탄기흥로 393-20 근린생활시설 197호 (여울동, 동탄역 파라곤)",
+      "town": "여울동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41597-2026-00047",
+      "name": "동탄역유림공인중개사사무소",
+      "address": "동탄감배산로 143 , 203동(근린생활시설) 111호(여울동, 동탄역 유림노르웨이숲)",
+      "town": "여울동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41597-2026-00011",
+      "name": "동탄역파라곤·유림공인중개사사무소",
+      "address": "동탄기흥로 393-20 ,판매시설동 B104호 (여울동, 동탄역 파라곤)",
+      "town": "여울동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41597-2026-00028",
+      "name": "동탄역프로공인중개사사무소",
+      "address": "동탄역로 102 판매시설동 1104호(여울동, 동탄역린스트라우스)",
+      "town": "여울동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41597-2026-00055",
+      "name": "동탄역화담부동산공인중개사사무소",
+      "address": "동탄감배산로 143 , 203동(근린생활시설) 184호(여울동, 동탄역 유림노르웨이숲)",
+      "town": "여울동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41597-2026-00014",
+      "name": "동탄역힐스단지내복주머니공인중개사사무소",
+      "address": "동탄감배산로 124-5 , 101동 107호(여울동, 힐스테이트동탄역센트릭)",
+      "town": "여울동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41590-2026-20005",
+      "name": "동탄이음터부동산공인중개사사무소",
+      "address": "동탄대로 683 , 118호(영천동, SH SQUAREⅡ)",
+      "town": "영천동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    },
+    {
+      "id": "41597-2026-00059",
+      "name": "동탄호반코너공인중개사사무소",
+      "address": "동탄순환대로22길 45 1217동 (상가동)101호(청계동, 동탄역 호반 써밋)",
+      "town": "청계동",
+      "result": "공식 도메인에서 번호·상호 일치 결과 없음. 영업상태 미확인",
+      "source": "https://gris.gg.go.kr/reb/selectRebListView.do"
+    }
+  ],
+  "exclusions": {
+    "known": "KBC광주방송",
+    "deferred": "https://www.gysports.co.kr/sports/",
+    "alternative": "https://gwangyang.go.kr/reserve/"
+  },
+  "next": "울산·경남, 충청 보류 목적지는 충청 재순회 시 확인"
+}

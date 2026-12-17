@@ -1,0 +1,589 @@
+{
+  "dateKST": "2026-12-13",
+  "base": "e674a1a7f5783f3e5d880df7552e951038b3e84a",
+  "entries": [
+    [
+      17,
+      "서울시 집합건물 통합정보마당",
+      "집합건물 관리규약·서면결의서 양식과 상담전화 운영시간 확인",
+      "openab.seoul.go.kr/wooriapt/wooriaptMain.do",
+      "집합건물 관리",
+      [
+        "서울"
+      ]
+    ],
+    [
+      2,
+      "인천시 상가임대차 분쟁상담",
+      "임대료·보증금·계약갱신·원상복구 전화상담과 방문예약 방법",
+      "www.incheon.go.kr/IC030208",
+      "임대차 분쟁상담",
+      [
+        "인천"
+      ]
+    ],
+    [
+      4,
+      "인천신용보증재단 보증상담 예약",
+      "인천 소상공인 보증상담 예약과 예약 내역 확인",
+      "www.icsinbo.or.kr/",
+      "사업자 보증",
+      [
+        "인천"
+      ]
+    ],
+    [
+      1,
+      "인천 전세피해지원센터",
+      "전세피해확인서 접수 및 금융·주거·법률 상담 장소와 이용시간",
+      "www.incheon.go.kr/housing/hou040101",
+      "전세피해 상담",
+      [
+        "인천"
+      ]
+    ],
+    [
+      12,
+      "코람코자산신탁 공매정보",
+      "코람코가 공고한 신탁부동산 공매 물건과 진행상태 조회",
+      "www.koramco.com/ko/pubsaleList",
+      "신탁부동산 공매"
+    ],
+    [
+      12,
+      "우리자산신탁 공매공고",
+      "공매 진행상태와 부동산별 매각공고·첨부서류 조회",
+      "www.wooriat.com/item/vendue/list",
+      "신탁부동산 공매"
+    ],
+    [
+      12,
+      "코리아신탁 공매물건",
+      "신탁 부동산별 공매·수의계약 상태와 공고 조회",
+      "www.ktrust.co.kr/?pages=thing&subs=thing02",
+      "신탁부동산 공매"
+    ],
+    [
+      13,
+      "서울시 시민법률상담",
+      "지역별 마을변호사·마을법무사 상담 예약과 사이버 법률상담 신청",
+      "legal.seoul.go.kr/legal/front/page/counsel.html?pAct=main",
+      "전문가 상담",
+      [
+        "서울"
+      ]
+    ],
+    [
+      17,
+      "서울주거상담",
+      "주거복지 상담 창구와 임차보증금·주거지원 사업 안내",
+      "www.seoulhousing.kr/",
+      "주거복지 상담",
+      [
+        "서울"
+      ]
+    ],
+    [
+      0,
+      "한국부동산원 부동산테크",
+      "한국부동산원의 부동산 시세 조회와 단지 정보",
+      "www.rtech.or.kr/portal/main/indexPage.do",
+      "단지 시세"
+    ],
+    [
+      4,
+      "서울금융복지상담센터",
+      "채무·재무 문제 상담 대상과 전화예약 후 방문 방법",
+      "youth.seoul.go.kr/content.do?key=2310100073",
+      "금융복지 상담",
+      [
+        "서울"
+      ]
+    ],
+    [
+      10,
+      "인천 소상공인 성장대로",
+      "지원사업을 접수상태별로 검색하고 공고별 지원 요건 확인",
+      "www.icsp.or.kr/main/bsns/ancm/list.do",
+      "소상공인 지원사업",
+      [
+        "인천"
+      ]
+    ],
+    [
+      8,
+      "법원행정처 관할법원 찾기",
+      "읍면동·도로명으로 1심 사건 관할 법원과 연락처 검색",
+      "lawclerk.scourt.go.kr/region/location/RegionSearchListAction.work",
+      "관할법원 검색"
+    ],
+    [
+      18,
+      "인천광역시 온라인통합예약",
+      "인천시 공공시설·교육·체험의 접수 일정 검색과 예약",
+      "www.incheon.go.kr/res/index",
+      "공공시설 예약",
+      [
+        "인천"
+      ]
+    ],
+    [
+      18,
+      "인천시설공단 통합예약",
+      "공단 운영 체육시설의 강습 신청과 공간 대관",
+      "reserve.insiseol.or.kr/",
+      "공공시설 예약",
+      [
+        "인천"
+      ]
+    ],
+    [
+      18,
+      "서울 120다산콜재단",
+      "서울시 생활·교통·민원 상담 채널과 이용방법 조회",
+      "www.120dasan.or.kr/dsnc/main/main.do",
+      "생활 민원상담",
+      [
+        "서울"
+      ]
+    ],
+    [
+      21,
+      "서울시 평생학습포털",
+      "분야별 온라인 강좌 검색과 수강 신청",
+      "sll.seoul.go.kr/",
+      "평생학습 강좌",
+      [
+        "서울"
+      ]
+    ],
+    [
+      21,
+      "인천 e배움캠퍼스",
+      "인천 시민을 위한 온라인 교육과정 검색·수강",
+      "incheon.ubob.com/",
+      "평생학습 강좌",
+      [
+        "인천"
+      ]
+    ],
+    [
+      25,
+      "인천광역시립박물관",
+      "인천 시립박물관·분관의 전시와 교육 프로그램 조회",
+      "www.incheon.go.kr/museum/index",
+      "박물관·전시",
+      [
+        "인천"
+      ]
+    ],
+    [
+      25,
+      "서울시립미술관 통합검색",
+      "전시·교육·소장품·도서를 검색",
+      "sema.seoul.go.kr/kr/sema/search/list",
+      "미술관·전시",
+      [
+        "서울"
+      ]
+    ],
+    [
+      26,
+      "인천일보",
+      "인천·경기 시군구별 지역 뉴스와 경제 보도",
+      "www.incheonilbo.com/",
+      "지역신문",
+      [
+        "인천",
+        "경기"
+      ]
+    ],
+    [
+      26,
+      "인천in",
+      "인천 지역 사회·문화·생활 기사 검색",
+      "www.incheonin.com/",
+      "지역신문",
+      [
+        "인천"
+      ]
+    ],
+    [
+      26,
+      "OBS경인TV",
+      "경기·인천 지역 뉴스와 방송 다시보기",
+      "www.obs.co.kr/",
+      "지역방송",
+      [
+        "경기",
+        "인천"
+      ]
+    ],
+    [
+      24,
+      "석모도자연휴양림",
+      "인천 강화 · 객실 예약 일정과 시설별 운영 공지",
+      "www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030071",
+      "숲속숙소",
+      [
+        "인천"
+      ],
+      "강화"
+    ],
+    [
+      24,
+      "국립무의도자연휴양림",
+      "인천 영종구 · 산림청 휴양림 숙박시설 일정과 예약",
+      "www.foresttrip.go.kr/indvz/main.do?hmpgId=0303",
+      "숲속숙소",
+      [
+        "인천"
+      ],
+      "영종구"
+    ],
+    [
+      24,
+      "강화자연휴양림",
+      "인천 강화 · 불은면 휴양림의 날짜별 숙박시설 예약 조회",
+      "www.foresttrip.go.kr/rep/or/fcfsRsrvtMain.do?hmpgId=ID04030105&menuId=001001",
+      "숲속숙소",
+      [
+        "인천"
+      ],
+      "강화"
+    ]
+  ],
+  "sources": [
+    "https://openab.seoul.go.kr/wooriapt/wooriaptMain.do",
+    "https://www.incheon.go.kr/IC030208",
+    "https://www.icsinbo.or.kr/",
+    "https://www.incheon.go.kr/housing/hou040101",
+    "https://www.koramco.com/ko/pubsaleList",
+    "https://www.wooriat.com/item/vendue/list",
+    "https://www.ktrust.co.kr/?pages=thing&subs=thing02",
+    "https://legal.seoul.go.kr/legal/front/page/counsel.html?pAct=main",
+    "https://www.seoulhousing.kr/",
+    "https://www.rtech.or.kr/portal/main/indexPage.do",
+    "https://youth.seoul.go.kr/content.do?key=2310100073",
+    "https://www.icsp.or.kr/main/bsns/ancm/list.do",
+    "https://lawclerk.scourt.go.kr/region/location/RegionSearchListAction.work",
+    "https://www.incheon.go.kr/res/index",
+    "https://reserve.insiseol.or.kr/",
+    "https://www.120dasan.or.kr/dsnc/main/main.do",
+    "https://sll.seoul.go.kr/",
+    "https://incheon.ubob.com/",
+    "https://www.incheon.go.kr/museum/index",
+    "https://sema.seoul.go.kr/kr/sema/search/list",
+    "https://www.incheonilbo.com/",
+    "https://www.incheonin.com/",
+    "https://www.obs.co.kr/",
+    "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=ID02030071",
+    "https://www.foresttrip.go.kr/indvz/main.do?hmpgId=0303",
+    "https://www.foresttrip.go.kr/rep/or/fcfsRsrvtMain.do?hmpgId=ID04030105&menuId=001001"
+  ],
+  "additionalEvidence": {
+    "2": [
+      "https://www.incheon.go.kr/eco/ECO030202"
+    ],
+    "17": [
+      "https://www.yeonsu.go.kr/lll/edu/kbs_info2.asp"
+    ],
+    "20": [
+      "https://www.cln.or.kr/cln/bbs/i-42/detail.do?ntt_sn=1571&pageIndex=3"
+    ]
+  },
+  "existingChecks": [
+    [
+      "DIR-1212-01",
+      "카페·커뮤니티 / 시민제안",
+      "대전시소 시민제안",
+      "https://www.daejeon.go.kr/seesaw/policyProposeList.do?menuSeq=5924"
+    ],
+    [
+      "DIR-1212-02",
+      "민원·복지 / 주민참여예산",
+      "대전광역시 주민참여예산",
+      "https://www.daejeon.go.kr/jumin/juminContentsHtmlView.do?menuSeq=6034"
+    ],
+    [
+      "DIR-1212-03",
+      "민원·복지 / 복지시설 검색",
+      "세종복지다옴 복지시설 찾기",
+      "https://pf.sjwf.or.kr/wfFacInfo.es?mid=a10901000000"
+    ],
+    [
+      "DIR-1212-04",
+      "카페·커뮤니티 / 마을공동체",
+      "대덕구공동체지원센터 공유공간",
+      "https://ddcenter.kr/app/place/index?md_id=place"
+    ],
+    [
+      "DIR-1212-05",
+      "카페·커뮤니티 / 마을공동체",
+      "동구 공동체지원센터 공간대관",
+      "https://dcscenter.kr/app/space_rental/agreement?md_id=space_rental"
+    ],
+    [
+      "DIR-1212-06",
+      "법무사·전문가 / 전문가 상담",
+      "대전 동구청 전문민원 전화상담",
+      "https://donggu.go.kr/dg/kor/contents/57"
+    ],
+    [
+      "DIR-1212-07",
+      "상가 임대차 / 상가 개업·인허가",
+      "화성오산교육지원청 교습소 신규설립",
+      "https://www.goehs.kr/goehs/cm/cntnts/cntntsView.do?cntntsId=2264&mi=18460"
+    ],
+    [
+      "DIR-1212-08",
+      "주거복지·관리 / 공공임대 조건",
+      "세종시설관리공단 행복아파트",
+      "https://sjfmc.or.kr/kor/sub04_03_06.do"
+    ],
+    [
+      "DIR-1212-09",
+      "신문·방송 / 지역신문",
+      "세종의소리",
+      "https://www.sjsori.com/"
+    ],
+    [
+      "DIR-1212-10",
+      "신문·방송 / 지역방송",
+      "대전MBC",
+      "https://tjmbc.co.kr/"
+    ],
+    [
+      "DIR-1212-11",
+      "대출·금융 / 사업자 보증",
+      "세종신용보증재단",
+      "https://www.sjsinbo.or.kr/main"
+    ],
+    [
+      "DIR-1212-12",
+      "교통·여행 / 버스정보",
+      "세종특별자치시 교통정보시스템",
+      "https://bis.sejong.go.kr/web/main/main.view"
+    ],
+    [
+      "DIR-V10-039",
+      "상권·창업",
+      "소상공인365",
+      "https://bigdata.sbiz.or.kr"
+    ],
+    [
+      "DIR-V10-040",
+      "상권·창업",
+      "서울시 상권분석서비스",
+      "https://golmok.seoul.go.kr"
+    ],
+    [
+      "DIR-V10-089",
+      "상가 임대차",
+      "서울시 상가임대차 온라인 상담",
+      "https://sftc.seoul.go.kr/fe/ld/cnslt/NR_list.do"
+    ],
+    [
+      "DIR-V10-067",
+      "재개발·지역정보",
+      "서울부동산정보광장",
+      "https://land.seoul.go.kr"
+    ],
+    [
+      "DIR-1208-27",
+      "법무사·전문가/중개업 통계자료",
+      "국토교통부 중개사무소 등록현황 통계",
+      "https://www.data.go.kr/data/15063946/fileData.do"
+    ]
+  ],
+  "officeRegistryComparison": [
+    {
+      "reg": "41590-2019-20150",
+      "name": "동탄시그널공인중개사사무소",
+      "address": "동탄기흥로257번가길 30-2 (방교동)",
+      "town": "방교동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41590-2024-20144",
+      "name": "동탄시범월드공인중개사사무소",
+      "address": "동탄중앙로 187 상가동 102호(반송동, 동탄시범다은마을 월드메르디앙 반도유보라)",
+      "town": "반송동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41597-2026-00029",
+      "name": "동탄신동금강공인중개사사무소",
+      "address": "동탄신리천로8길 46 금강펜테리움6차센트럴파크 근린생활시설1동 1-109호(신동)",
+      "town": "신동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41590-2016-10200",
+      "name": "동탄신리공인중개사사무소",
+      "address": "동탄순환대로16길 81 101호",
+      "town": "",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41590-2016-10042",
+      "name": "동탄실리콘앨리대표공인중개사사무소",
+      "address": "동탄영천로 150 S동 B128호 (영천동, 현대 실리콘앨리 동탄)",
+      "town": "영천동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41590-2019-20038",
+      "name": "동탄썬공인중개사사무소",
+      "address": "지산1길 3-5 104호(영천동)",
+      "town": "영천동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41590-2023-20046",
+      "name": "동탄아이파크믿음공인중개사사무소",
+      "address": "동탄지성로 42 상가동 106호(반송동,동탄시범한빛마을동탄아이파크)",
+      "town": "반송동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41590-2024-20118",
+      "name": "동탄아이파크탑공인중개사사무소",
+      "address": "동탄지성로 42 상가동 114호(반송동, 동반시범한빛마을동탄아이파크)",
+      "town": "반송동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41597-2026-00084",
+      "name": "동탄아이파크탑공인중개사사무소",
+      "address": "동탄반석로 193 상가동 114호 (반송동, 동탄시범한빛마을 동탄아이파크)",
+      "town": "반송동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41590-2021-20144",
+      "name": "동탄애살다공인중개사사무소",
+      "address": "동탄순환대로20길 70 상가동 102호(목동, 한신더휴)",
+      "town": "목동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41597-2026-00018",
+      "name": "동탄애살다공인중개사사무소",
+      "address": "동탄대로6길 84 상가동 104호(산척동, 동탄호수공원역 레이크시티)",
+      "town": "산척동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41590-2023-20027",
+      "name": "동탄앨리원공인중개사사무소",
+      "address": "동탄대로23길 101 122호(영천동, W-스페이스)",
+      "town": "영천동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41590-2015-10102",
+      "name": "동탄에이스공인중개사사무소",
+      "address": "동탄대로시범길 122 상가동-1, 103호(청계동,시범호반베르디움)",
+      "town": "청계동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41597-2026-00085",
+      "name": "동탄여기공인중개사사무소",
+      "address": "동탄대로6길 9 115호 (산척동)",
+      "town": "산척동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41590-2025-20060",
+      "name": "동탄역9시부동산공인중개사사무소",
+      "address": "동탄광역환승로 73 207동 E167호(여울동, 동탄역 반도유보라 아이비파크 8.0)",
+      "town": "여울동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41590-2021-20009",
+      "name": "동탄역Q공인중개사사무소",
+      "address": "동탄역로 124 제1동 104호(여울동, 동탄역윤정프라자)",
+      "town": "여울동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41590-2018-10395",
+      "name": "동탄역강남공인중개사사무소",
+      "address": "동탄대로 551-16 117호(여울동, 동탄역푸르지오시티)",
+      "town": "여울동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41590-2016-10178",
+      "name": "동탄역공인중개사사무소",
+      "address": "동탄첨단산업1로 14 101호(영천동)",
+      "town": "영천동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41590-2015-10345",
+      "name": "동탄역광비콤오래오래공인중개사사무소",
+      "address": "동탄감배산로 143 203동 107호(여울동, 동탄역 유림노르웨이숲)",
+      "town": "여울동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    },
+    {
+      "reg": "41590-2024-20133",
+      "name": "동탄역광장공인중개사사무소",
+      "address": "동탄오산로 86-7 104호(여울동, 광장프리미엄빌Ⅱ)",
+      "town": "여울동",
+      "ledgerName": true,
+      "ledgerAddress": true,
+      "status": "현행 미확인"
+    }
+  ],
+  "officeStatusConfirmed": 0,
+  "officeStatusChanges": 0,
+  "officeSources": [
+    "gris.gg.go.kr/reb/selectRebListView.do",
+    "www.hscity.go.kr/www/partInfo/houseEstate/estatesearch.jsp",
+    "www.data.go.kr/data/15063946/fileData.do"
+  ],
+  "next": "부산·대구. 등기·권리분석, 세금, 건축, 청약 및 금융 보류 공식 서비스 우선."
+}

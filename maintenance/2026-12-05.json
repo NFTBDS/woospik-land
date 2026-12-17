@@ -1,0 +1,315 @@
+{
+  "date": "2026-12-05",
+  "topics": [
+    0,
+    1,
+    3,
+    5,
+    10,
+    11,
+    20,
+    21
+  ],
+  "next": [
+    8,
+    9,
+    13,
+    14,
+    15,
+    16,
+    22,
+    23
+  ],
+  "regions": [
+    "인천",
+    "대구",
+    "부산",
+    "서울",
+    "경기 화성"
+  ],
+  "newServices": [
+    {
+      "category": 0,
+      "name": "인천광역시 부동산 가격지도",
+      "url": "https://imap.incheon.go.kr/sgp/por/main/map.do"
+    },
+    {
+      "category": 0,
+      "name": "대구광역시 3D지도",
+      "url": "https://3d.daegu.go.kr"
+    },
+    {
+      "category": 1,
+      "name": "LH 전세임대포털",
+      "url": "https://jeonse.lh.or.kr/jw/main.do"
+    },
+    {
+      "category": 1,
+      "name": "서울주거포털 전세가격 상담",
+      "url": "https://housing.seoul.go.kr/site/main/content/sh04_050001"
+    },
+    {
+      "category": 3,
+      "name": "부산도시공사 BMC청약센터",
+      "url": "https://apply.bmc.busan.kr"
+    },
+    {
+      "category": 3,
+      "name": "인천광역시 광역주거복지센터 모집공고",
+      "url": "https://www.ihwc.or.kr/recruit/recruitList.do"
+    },
+    {
+      "category": 5,
+      "name": "서울시 ETAX",
+      "url": "https://etax.seoul.go.kr"
+    },
+    {
+      "category": 5,
+      "name": "한국지방세연구원 지방세 법령정보시스템",
+      "url": "https://www.olta.re.kr/main.do"
+    },
+    {
+      "category": 10,
+      "name": "소상공인24",
+      "url": "https://www.sbiz24.kr"
+    },
+    {
+      "category": 10,
+      "name": "K-Startup 창업지원포털",
+      "url": "https://www.k-startup.go.kr/web"
+    },
+    {
+      "category": 11,
+      "name": "건축물 생애이력 관리시스템",
+      "url": "https://blcm.go.kr"
+    },
+    {
+      "category": 11,
+      "name": "건축HUB 설계공모",
+      "url": "https://www.hub.go.kr/portal/dpsMain.do"
+    },
+    {
+      "category": 20,
+      "name": "SR 승차권 예약",
+      "url": "https://etk.srail.kr/main.do"
+    },
+    {
+      "category": 20,
+      "name": "서울시 교통정보시스템 TOPIS",
+      "url": "https://topis.seoul.go.kr"
+    },
+    {
+      "category": 21,
+      "name": "대학알리미",
+      "url": "https://www.academyinfo.go.kr"
+    },
+    {
+      "category": 21,
+      "name": "KOCW 대학공개강의",
+      "url": "https://www.kocw.net/home/search/search.do"
+    }
+  ],
+  "existingLinks": [
+    {
+      "url": "https://www.khug.or.kr",
+      "result": "공식 점검 안내"
+    },
+    {
+      "url": "https://nhuf.molit.go.kr",
+      "result": "공식 점검 안내"
+    },
+    {
+      "url": "https://www.applyhome.co.kr",
+      "result": "조회 환경에서 404"
+    },
+    {
+      "url": "https://www.realtyprice.kr",
+      "result": "공시가격 열람 화면 연결"
+    },
+    {
+      "url": "https://www.hometax.go.kr",
+      "result": "공식 진입 화면 응답"
+    },
+    {
+      "url": "https://www.wetax.go.kr",
+      "result": "공식 진입 화면 응답"
+    },
+    {
+      "url": "https://www.iros.go.kr",
+      "result": "진입 응답, 본문 해독 제한"
+    },
+    {
+      "url": "https://www.gov.kr",
+      "result": "공식 진입 화면 응답"
+    },
+    {
+      "url": "https://www.eum.go.kr",
+      "result": "공식 진입 화면 응답"
+    },
+    {
+      "url": "https://www.vworld.kr",
+      "result": "직접 접속 확인 보류"
+    }
+  ],
+  "sources": [
+    "https://www.bsjunggu.go.kr/index.junggu?menuCd=DOM_000000112003009000",
+    "https://gris.gg.go.kr/reb/selectRebListView.do",
+    "https://www.hscity.go.kr/www/partInfo/houseEstate/estatesearch.jsp"
+  ],
+  "unverified": "공식 실시간 등록원장에서 개별 영업상태를 확인하지 못함. 자율점검 대조 자료는 주소 일부만 제공. 새로운 휴폐업 등으로 단정하지 않음.",
+  "offices": [
+    {
+      "id": "41590-2021-20148",
+      "name": "공실앤톡부동산중개법인",
+      "addressObserved": "경기도 화성시 동탄구 영천동",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=64",
+      "nameMatches": true,
+      "sourceRecordDate": "2026-08-04"
+    },
+    {
+      "id": "41590-2021-20219",
+      "name": "월드114공인중개사사무소",
+      "addressObserved": "경기도 화성시 반송동",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=64",
+      "nameMatches": true,
+      "sourceRecordDate": "2026-07-31"
+    },
+    {
+      "id": "41590-2023-20099",
+      "name": "동원수공인중개사사무소",
+      "addressObserved": "목동",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=64",
+      "nameMatches": true,
+      "sourceRecordDate": "2026-07-31"
+    },
+    {
+      "id": "41597-2026-00058",
+      "name": "OK공인중개사사무소",
+      "addressObserved": "동탄대로9가길 23 동탄레이크원 B동 1318호(송동)",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC?page=2",
+      "nameMatches": true
+    },
+    {
+      "id": "가3629-2602",
+      "name": "OK부동산공인중개사사무소",
+      "addressObserved": "동학산1길 6-14",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC?page=2",
+      "nameMatches": true,
+      "addressSource": "https://jusoga.com/b/4159012800100160005000001/%EA%B2%BD%EA%B8%B0%EB%8F%84-%ED%99%94%EC%84%B1%EC%8B%9C-%EB%8F%99%ED%83%84%EA%B5%AC-%EB%8F%99%ED%95%99%EC%82%B01%EA%B8%B8-6-14-%EC%84%9D%EC%9A%B0%EB%8F%99",
+      "townAdded": "석우동"
+    },
+    {
+      "id": "41597-2026-00034",
+      "name": "OK엘크루공인중개사사무소",
+      "addressObserved": "동탄대로1길 92 , 상가동 106호(장지동,엔에이치에프엘크루)",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC?page=2",
+      "nameMatches": true
+    },
+    {
+      "id": "41590-2021-20155",
+      "name": "SH타임스퀘어1공인중개사사무소",
+      "addressObserved": "동탄대로 635 , 119호(영천동)",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC?page=2",
+      "nameMatches": true
+    },
+    {
+      "id": "41590-2018-10362",
+      "name": "SKV1공인중개사사무소",
+      "addressObserved": "동탄대로23길 121 125호 (영천동, 우미 뉴브)",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC?page=2",
+      "nameMatches": true
+    },
+    {
+      "id": "41590-2024-20061",
+      "name": "THE좋은힐스공인중개사사무소",
+      "addressObserved": "동탄대로 676 , 201동 1201호(영천동, 힐스테이트동탄역멀티플라이어오피스텔)",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC?page=2",
+      "nameMatches": true
+    },
+    {
+      "id": "41590-2023-20014",
+      "name": "YouTube거성부동산중개",
+      "addressObserved": "동탄대로9가길 7 101호 일부(송동, 동탄 디웨이브)",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC?page=2",
+      "nameMatches": true
+    },
+    {
+      "id": "41590-2022-20037",
+      "name": "가원부동산공인중개사사무소",
+      "addressObserved": "동탄대로 646-2 A동 103호(영천동)",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC?page=2",
+      "nameMatches": true
+    },
+    {
+      "id": "41590-2023-20105",
+      "name": "갓브릿지공인중개사사무소",
+      "addressObserved": "동탄대로6길 29 306호(산척동,에비뉴223프라자)",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC?page=2",
+      "nameMatches": true
+    },
+    {
+      "id": "41590-2018-20057",
+      "name": "강남공인중개사사무소",
+      "addressObserved": "경기동로 476",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC?page=2",
+      "nameMatches": true,
+      "addressSource": "https://findby.co.kr/details/18510-415973012069-st-69820967a50871f49556acd1",
+      "townAdded": "장지동"
+    },
+    {
+      "id": "41590-2021-20171",
+      "name": "강남공인중개사사무소",
+      "addressObserved": "노작로 203 106호(반송동, 서해더블루)",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC?page=2",
+      "nameMatches": true
+    },
+    {
+      "id": "41597-2026-00016",
+      "name": "강산공인중개사사무소",
+      "addressObserved": "동탄중심상가2길 8 401호",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC?page=2",
+      "nameMatches": true,
+      "addressSource": "https://plaza.codethetrack.com/detail/3539453",
+      "townAdded": "반송동"
+    },
+    {
+      "id": "41590-2015-10019",
+      "name": "거산부동산공인중개사사무소",
+      "addressObserved": "동탄치동천로2길 3-4 (영천동)",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC?page=2",
+      "nameMatches": true
+    },
+    {
+      "id": "가3629-1911",
+      "name": "거성공인중개사사무소",
+      "addressObserved": "메타폴리스로 44 거성프라자 102호",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC?page=2",
+      "nameMatches": true,
+      "addressSource": "https://jusoga.com/b/4159012700100700000000003/%EA%B2%BD%EA%B8%B0%EB%8F%84-%ED%99%94%EC%84%B1%EC%8B%9C-%EB%8F%99%ED%83%84%EA%B5%AC-%EB%A9%94%ED%83%80%ED%8F%B4%EB%A6%AC%EC%8A%A4%EB%A1%9C-44-%EB%B0%98%EC%86%A1%EB%8F%99",
+      "townAdded": "반송동"
+    },
+    {
+      "id": "41590-2016-10015",
+      "name": "건(建)영(榮)공인중개사사무소",
+      "addressObserved": "노작로2길 32-1 (반송동)",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC?page=2",
+      "nameMatches": true
+    },
+    {
+      "id": "41590-2017-10171",
+      "name": "건우공인중개사사무소",
+      "addressObserved": "동탄장지천5길 16-20 101호(장지동)",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC?page=2",
+      "nameMatches": true
+    },
+    {
+      "id": "41590-2025-20020",
+      "name": "경남OK공인중개사사무소",
+      "addressObserved": "동탄순환대로20길 69 상가동 105호",
+      "source": "https://apt25.co.kr/realtor/%EA%B2%BD%EA%B8%B0/%ED%99%94%EC%84%B1%EC%8B%9C%EB%8F%99%ED%83%84%EA%B5%AC?page=2",
+      "nameMatches": true,
+      "addressSource": "https://dorojuso.kr/4159013400200250001000012/%EA%B2%BD%EA%B8%B0%EB%8F%84-%ED%99%94%EC%84%B1%EC%8B%9C-%EB%8F%99%ED%83%84%EA%B5%AC-%EB%8F%99%ED%83%84%EC%88%9C%ED%99%98%EB%8C%80%EB%A1%9C20%EA%B8%B8-69-%EB%AA%A9%EB%8F%99-%EC%97%94%EC%97%90%EC%9D%B4%EC%B9%98%EC%97%90%ED%94%84%EA%B2%BD%EB%82%A8%EC%95%84%EB%84%88%EC%8A%A4%EB%B9%8C",
+      "townAdded": "목동"
+    }
+  ]
+}

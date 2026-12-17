@@ -1,0 +1,376 @@
+{
+  "dateKST": "2026-12-10",
+  "source": "9924e056e68717a4de67f67d2a84829e515da640",
+  "entries": [
+    [
+      17,
+      "울산도시공사 임대공고",
+      "울산 공공임대주택 입주자 모집·예비입주 공고 조회",
+      "www.umca.co.kr/umca/bbs/list.do?bbsId=BBS_0000000000000004&mId=001001004000000000",
+      "공공임대 모집",
+      [
+        "울산"
+      ]
+    ],
+    [
+      22,
+      "울산광역시 소비자센터",
+      "울산 지역 소비자 피해 상담 접수 방법과 상담 범위",
+      "www.ulsan.go.kr/s/consumer/contents.ulsan?mId=001002001000000000",
+      "소비자 상담",
+      [
+        "울산"
+      ]
+    ],
+    [
+      26,
+      "울산MBC 최신기사",
+      "울산 지역방송 최신 뉴스와 분야별 보도",
+      "www.usmbc.co.kr/LatestNews",
+      "지역방송",
+      [
+        "울산"
+      ]
+    ],
+    [
+      20,
+      "창원버스정보시스템",
+      "창원시 시내버스 노선·정류장 검색과 도착 예정 정보",
+      "bus.changwon.go.kr/",
+      "버스·도착정보",
+      [
+        "경남"
+      ],
+      "창원"
+    ],
+    [
+      18,
+      "양산시 통합예약",
+      "양산시 공공예약. 강좌·체육시설·대관시설 신청과 예약 확인",
+      "www.yangsan.go.kr/booking/main.do",
+      "공공시설 예약",
+      [
+        "경남"
+      ],
+      "양산"
+    ],
+    [
+      18,
+      "광양시 체육시설 통합예약",
+      "광양시 체육시설 수강·대관 신청과 배정 결과 확인",
+      "www.gysports.co.kr/sports/",
+      "공공시설 예약",
+      [
+        "전남"
+      ],
+      "광양"
+    ],
+    [
+      3,
+      "경남개발공사 분양공고",
+      "경남개발공사 공급 토지 등 분양공고 검색",
+      "www.gndc.co.kr/boardlist.do?seqId=0000006379",
+      "공공 공급공고",
+      [
+        "경남"
+      ]
+    ],
+    [
+      20,
+      "경상남도교통문화연수원 교육일정",
+      "경남 운수종사자 교육과정·교육장·날짜 확인",
+      "www.gntti.or.kr/proc/calendar01",
+      "운수종사자 교육",
+      [
+        "경남"
+      ]
+    ],
+    [
+      26,
+      "경상일보",
+      "울산 지역신문 뉴스와 지역 현안 검색",
+      "www.ksilbo.co.kr",
+      "지역신문",
+      [
+        "울산"
+      ]
+    ],
+    [
+      22,
+      "한국소비자원 피해구제·분쟁조정",
+      "피해구제 신청과 분쟁조정 사례 조회",
+      "www.kca.go.kr/odr/",
+      "소비자 분쟁조정"
+    ],
+    [
+      15,
+      "경남통계",
+      "경상남도 분야별 통계와 시군 통계 검색",
+      "bigdata.gyeongnam.go.kr/index.gn?menuCd=DOM_000000115000000000",
+      "지역통계",
+      [
+        "경남"
+      ]
+    ],
+    [
+      24,
+      "양산 숲애서",
+      "경남 양산 · 양산시시설관리공단 치유 숙박시설 객실·예약 안내",
+      "www.yssisul.or.kr/forest/rooms",
+      "숲속숙소",
+      [
+        "경남"
+      ],
+      "양산"
+    ],
+    [
+      20,
+      "울산광역시 버스정보 API",
+      "울산 버스 노선·정류장·도착정보 개발용 데이터 조회",
+      "www.data.go.kr/data/15159637/openapi.do",
+      "교통 데이터 API",
+      [
+        "울산"
+      ]
+    ],
+    [
+      3,
+      "한국부동산원 청약홈 분양정보 조회 API",
+      "주택형별 입주자모집공고·공급정보를 데이터로 조회",
+      "www.data.go.kr/data/15098547/openapi.do",
+      "청약 데이터 API"
+    ],
+    [
+      1,
+      "국토교통부 연립다세대 전월세 실거래가 API",
+      "연립다세대 전월세 거래자료를 법정동 코드와 계약월로 조회",
+      "www.data.go.kr/data/15126473/openapi.do",
+      "임대차 데이터 API"
+    ],
+    [
+      1,
+      "국토교통부 오피스텔 전월세 실거래가 API",
+      "오피스텔 전월세 거래자료를 법정동 코드와 계약월로 조회",
+      "www.data.go.kr/data/15126475/openapi.do",
+      "임대차 데이터 API"
+    ],
+    [
+      1,
+      "국토교통부 단독·다가구 전월세 실거래가 API",
+      "단독·다가구 전월세 거래자료를 법정동 코드와 계약월로 조회",
+      "www.data.go.kr/data/15126472/openapi.do",
+      "임대차 데이터 API"
+    ],
+    [
+      0,
+      "국토교통부 연립다세대 매매 실거래가 API",
+      "연립다세대 매매 신고자료를 지역·계약월별로 조회",
+      "www.data.go.kr/data/15126467/openapi.do",
+      "매매 데이터 API"
+    ],
+    [
+      0,
+      "국토교통부 토지 매매 실거래가 API",
+      "토지 매매 신고자료를 지역·계약월별로 조회",
+      "www.data.go.kr/data/15126466/openapi.do",
+      "매매 데이터 API"
+    ],
+    [
+      6,
+      "국토교통부 토지소유정보 API",
+      "필지 소유 구분과 소유상태 속성 조회. 등기 확인은 인터넷등기소 이용",
+      "www.data.go.kr/data/15123976/openapi.do",
+      "토지 공부 데이터"
+    ],
+    [
+      6,
+      "국토교통부 토지임야정보 API",
+      "토지·임야대장의 소재·지번·지목·면적 조회",
+      "www.data.go.kr/data/15123884/openapi.do",
+      "토지 공부 데이터"
+    ],
+    [
+      7,
+      "국토교통부 토지이용계획정보 API",
+      "토지이용계획의 공간 도형과 필지별 속성 조회",
+      "www.data.go.kr/data/15123973/openapi.do",
+      "토지이용 데이터"
+    ],
+    [
+      7,
+      "국토교통부 용도지역지구정보 API",
+      "용도지역·지구 공간 도형 조회",
+      "www.data.go.kr/data/15123895/openapi.do",
+      "토지이용 데이터"
+    ],
+    [
+      7,
+      "국토교통부 토지이용규제정보서비스 API",
+      "시군구·지역지구별 행위 제한 정보 조회",
+      "www.data.go.kr/data/15058410/openapi.do",
+      "토지이용 데이터"
+    ],
+    [
+      7,
+      "국토교통부 택지개발 토지이용계획도 API",
+      "택지개발 사업지구와 주택건설용지·공공시설용지 계획도 조회",
+      "www.data.go.kr/data/15057876/openapi.do",
+      "택지개발 계획도"
+    ],
+    [
+      5,
+      "국토교통부 개별공시지가정보 API",
+      "필지별 개별공시지가 속성 및 공간정보 조회",
+      "www.data.go.kr/data/15124014/openapi.do",
+      "공시지가 데이터"
+    ],
+    [
+      15,
+      "울산광역시 통계연보",
+      "울산시 연도별 통계연보 열람과 파일 다운로드",
+      "www.ulsan.go.kr/s/statData/public/list.ulsan?codeId=PBL001&mId=001004001000000000",
+      "지역통계",
+      [
+        "울산"
+      ]
+    ]
+  ],
+  "existingLinks": [
+    {
+      "id": "DIR-1209-11",
+      "name": "행정안전부 지역별 지방세 현황 API",
+      "url": "https://www.data.go.kr/data/15107402/openapi.do",
+      "status": "본문 확인"
+    },
+    {
+      "id": "DIR-1209-10",
+      "name": "법제처 법령해석례 검색",
+      "url": "https://www.law.go.kr/LSW/expcSc.do?menuId=7",
+      "status": "본문 확인"
+    },
+    {
+      "id": "DIR-1209-03",
+      "name": "광주주거복지포털 입주자모집공고",
+      "url": "https://xn--v69aylw70b3vla29io83afif.kr/pubRantal/pubRantalSch.do",
+      "status": "본문 확인"
+    },
+    {
+      "id": "DIR-1209-12",
+      "name": "지방재정365 세목별 세수신장률 API",
+      "url": "https://www.data.go.kr/data/15138855/openapi.do",
+      "status": "본문 확인"
+    },
+    {
+      "id": "DIR-1209-13",
+      "name": "전남신용보증재단",
+      "url": "https://www.jnsinbo.or.kr/jnsinbo/intro.do",
+      "status": "본문 확인"
+    },
+    {
+      "id": "DIR-1209-05",
+      "name": "광주광역시체육회 시설 대관",
+      "url": "https://www.gwangjusportsinfo.org/space/space_view/1",
+      "status": "본문 확인"
+    },
+    {
+      "id": "DIR-1209-07",
+      "name": "목포MBC 뉴스데스크",
+      "url": "https://www.mpmbc.co.kr/NewsDesk",
+      "status": "본문 확인"
+    },
+    {
+      "id": "DIR-1209-06",
+      "name": "순천광장신문",
+      "url": "https://www.agoranews.kr",
+      "status": "본문 확인"
+    },
+    {
+      "id": "DIR-1209-09",
+      "name": "국민참여입법센터",
+      "url": "https://opinion.lawmaking.go.kr",
+      "status": "본문 확인"
+    },
+    {
+      "id": "DIR-1209-02",
+      "name": "전남개발공사 분양공고",
+      "url": "https://www.jndc.co.kr/web/main/bbs/parcelout",
+      "status": "본문 확인"
+    },
+    {
+      "id": "DIR-1209-01",
+      "name": "전남광주통합특별시청",
+      "url": "https://www.jeonnam-gwangju.go.kr",
+      "status": "본문 확인"
+    },
+    {
+      "id": "DIR-1209-08",
+      "name": "여수MBC 뉴스데스크",
+      "url": "https://ysmbc.co.kr/NewsDesk",
+      "status": "본문 확인"
+    },
+    {
+      "id": "DIR-1209-04",
+      "name": "광양시청 통합예약",
+      "url": "https://gwangyang.go.kr/reserve",
+      "status": "기존 주소 접속 보류 → 끝에 /를 붙인 공식 주소 본문 확인"
+    }
+  ],
+  "financeDeferred": [
+    "www.kjbank.com",
+    "www.iprovest.com",
+    "home.imeritz.com",
+    "securities.koreainvestment.com",
+    "banking.nonghyup.com",
+    "www.samsungpop.com",
+    "www.daishin.com",
+    "www.nhqv.com",
+    "www.kbsec.com"
+  ],
+  "specifiedCandidates": {
+    "deferred": "www.ulsan.go.kr/bus/findWay",
+    "published": [
+      "www.umca.co.kr/umca/bbs/list.do?bbsId=BBS_0000000000000004&mId=001001004000000000",
+      "www.ulsan.go.kr/s/consumer/contents.ulsan?mId=001002001000000000",
+      "www.usmbc.co.kr/LatestNews",
+      "bus.changwon.go.kr/",
+      "www.yangsan.go.kr/booking/main.do"
+    ]
+  },
+  "offices": [
+    {
+      "registration": "41590-2021-20148",
+      "registeredName": "공실앤톡부동산중개법인",
+      "selfReportName": "공실앤톡부동산중개법인",
+      "address": "동탄기흥로 557 , 103호(영천동)",
+      "selfReportURL": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=64",
+      "status": "영업상태 미확인"
+    },
+    {
+      "registration": "41590-2021-20219",
+      "registeredName": "월드114공인중개사사무소",
+      "selfReportName": "월드114공인중개사사무소",
+      "address": "동탄중앙로 187 상가동 106호(반송동)",
+      "selfReportURL": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=64",
+      "status": "영업상태 미확인"
+    },
+    {
+      "registration": "41590-2023-20099",
+      "registeredName": "동원수공인중개사사무소",
+      "selfReportName": "동원수공인중개사사무소",
+      "address": "동탄순환대로19길 21 상가2019동 B104호(목동, 동탄동원로얄듀크2차)",
+      "selfReportURL": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=64",
+      "status": "영업상태 미확인"
+    },
+    {
+      "registration": "41597-2026-00031",
+      "registeredName": "동탄역자이으뜸공인중개사사무소",
+      "selfReportName": "동탄단지내으뜸공인중개사사무소",
+      "address": "동탄대로24길 117 상가동 23호(영천동 , 동탄파크자이)",
+      "selfReportURL": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=115",
+      "status": "영업상태 미확인"
+    }
+  ],
+  "officeSource": "https://gris.gg.go.kr/reb/selectRebListView.do",
+  "officeLimitation": "등록번호 2건 실시간 결과표 연동 실패. 화성시 과거 자율점검 4건 대조, 현재 영업상태 확정 0. 신규번호 00031 상호 불일치.",
+  "next": "강원·제주, 상가 임대차·전문가·지역개발·경매·지도·커뮤니티, 문화·교육 및 숙박"
+}

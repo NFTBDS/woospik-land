@@ -1,0 +1,564 @@
+{
+  "dateKST": "2026-12-12",
+  "base": "f315f4b5c043d8d12338172738c25f5e9974d8b3",
+  "entries": [
+    [
+      14,
+      "대전시소 시민제안",
+      "대전시 정책 제안을 검색하고 진행·답변 상태 확인",
+      "www.daejeon.go.kr/seesaw/policyProposeList.do?menuSeq=5924",
+      "시민제안",
+      [
+        "대전"
+      ]
+    ],
+    [
+      18,
+      "대전광역시 주민참여예산",
+      "예산 사업 제안 일정·서식, 선정 결과와 추진상황 조회",
+      "www.daejeon.go.kr/jumin/juminContentsHtmlView.do?menuSeq=6034",
+      "주민참여예산",
+      [
+        "대전"
+      ]
+    ],
+    [
+      18,
+      "세종복지다옴 복지시설 찾기",
+      "세종시 복지시설을 장애인·노인·아동 등 이용 대상별로 검색",
+      "pf.sjwf.or.kr/wfFacInfo.es?mid=a10901000000",
+      "복지시설 검색",
+      [
+        "세종"
+      ]
+    ],
+    [
+      14,
+      "대덕구공동체지원센터 공유공간",
+      "대덕구 주민을 위한 공동체 공간별 수용 인원과 대관 절차 조회",
+      "ddcenter.kr/app/place/index?md_id=place",
+      "마을공동체",
+      [
+        "대전"
+      ],
+      "대덕구"
+    ],
+    [
+      14,
+      "동구 공동체지원센터 공간대관",
+      "대전 동구 주민공간의 대관 조건과 신청·승인 방법 확인",
+      "dcscenter.kr/app/space_rental/agreement?md_id=space_rental",
+      "마을공동체",
+      [
+        "대전"
+      ],
+      "동구"
+    ],
+    [
+      13,
+      "대전 동구청 전문민원 전화상담",
+      "세무·건축·법무·소상공인 창업 분야 무료 전화상담 연락처와 이용시간",
+      "donggu.go.kr/dg/kor/contents/57",
+      "전문가 상담",
+      [
+        "대전"
+      ],
+      "동구"
+    ],
+    [
+      2,
+      "화성오산교육지원청 교습소 신규설립",
+      "화성·오산에서 교습소를 열 때 확인할 임대차·건축 서류와 설립 신고 서식",
+      "www.goehs.kr/goehs/cm/cntnts/cntntsView.do?cntntsId=2264&mi=18460",
+      "상가 개업·인허가",
+      [
+        "경기"
+      ],
+      [
+        "화성",
+        "오산"
+      ]
+    ],
+    [
+      17,
+      "세종시설관리공단 행복아파트",
+      "도램마을 7·8단지 영구임대주택의 면적별 임대조건과 대상 확인",
+      "sjfmc.or.kr/kor/sub04_03_06.do",
+      "공공임대 조건",
+      [
+        "세종"
+      ]
+    ],
+    [
+      26,
+      "세종의소리",
+      "세종 지역사회·정책·경제 기사 열람",
+      "www.sjsori.com/",
+      "지역신문",
+      [
+        "세종"
+      ]
+    ],
+    [
+      26,
+      "대전MBC",
+      "대전문화방송의 지역 뉴스와 방송 프로그램 조회",
+      "tjmbc.co.kr/",
+      "지역방송",
+      [
+        "대전",
+        "세종",
+        "충남"
+      ]
+    ],
+    [
+      4,
+      "세종신용보증재단",
+      "세종 소상공인을 위한 보증상품·상담 및 비대면 보증 신청",
+      "www.sjsinbo.or.kr/main",
+      "사업자 보증",
+      [
+        "세종"
+      ]
+    ],
+    [
+      20,
+      "세종특별자치시 교통정보시스템",
+      "시내버스 노선과 정류장 검색",
+      "bis.sejong.go.kr/web/main/main.view",
+      "버스정보",
+      [
+        "세종"
+      ]
+    ],
+    [
+      24,
+      "장태산자연휴양림",
+      "대전 서구 · 숲나들e에서 날짜별 숙박시설 조회와 예약",
+      "www.foresttrip.go.kr/rep/or/fcfsRsrvtMain.do?hmpgId=ID02030106&menuId=001001",
+      "숲속숙소",
+      [
+        "대전"
+      ],
+      "서구"
+    ],
+    [
+      17,
+      "대전청년포털 청년 월세지원",
+      "대전 청년 월세지원 사업의 신청 요건·모집 일정과 신청내역 확인",
+      "daejeonyouthportal.kr/content/CT_000000000061/cntPage.do?commonMenuNo=79_80",
+      "청년 주거비 지원",
+      [
+        "대전"
+      ]
+    ],
+    [
+      23,
+      "세종시설관리공단 대형폐기물 배출신청",
+      "대형폐기물 배출 신고, 신청 내역 조회와 신고필증 출력",
+      "www.sjwaste.kr/",
+      "대형폐기물 신고",
+      [
+        "세종"
+      ]
+    ],
+    [
+      18,
+      "대전광역시 OK예약서비스",
+      "공공시설 대관과 교육·체험 프로그램의 접수 일정 및 예약",
+      "www.daejeon.go.kr/okr2019/index.do",
+      "공공시설 예약",
+      [
+        "대전"
+      ]
+    ],
+    [
+      25,
+      "대전시립미술관",
+      "전시 일정과 미술관 교육·관람 정보",
+      "www.daejeon.go.kr/dma/index.do",
+      "미술관·전시",
+      [
+        "대전"
+      ]
+    ],
+    [
+      2,
+      "한국토지주택공사 임대상가 현황",
+      "공공임대단지 상가의 위치·유형·면적·임대조건 자료",
+      "www.data.go.kr/data/15170866/fileData.do",
+      "임대상가 데이터"
+    ],
+    [
+      11,
+      "대전광역시 건축허가 통계",
+      "2023년 4월 기준 건축허가 통계 파일",
+      "www.data.go.kr/data/15072381/fileData.do",
+      "건축 통계 파일",
+      [
+        "대전"
+      ]
+    ],
+    [
+      11,
+      "대전광역시 건축착공 통계",
+      "2023년 4월 기준 건축착공 통계 파일",
+      "www.data.go.kr/data/15072383/fileData.do",
+      "건축 통계 파일",
+      [
+        "대전"
+      ]
+    ],
+    [
+      11,
+      "국토교통부 건축인허가 주택유형",
+      "건축 인허가 대장별 주택유형과 세대수 파일",
+      "www.data.go.kr/data/15044681/fileData.do",
+      "건축 인허가 데이터"
+    ],
+    [
+      10,
+      "소상공인시장진흥공단 MZ상권 공간자료",
+      "2024년 1월 기준 청년층 유동인구 관련 상권 공간자료",
+      "www.data.go.kr/data/15167406/fileData.do",
+      "상권 데이터 파일"
+    ],
+    [
+      16,
+      "대전광역시 도시재생지원센터 현황 파일",
+      "2023년 3월 기준 지역 도시재생지원센터 현황",
+      "www.data.go.kr/data/15112939/fileData.do",
+      "도시재생 자료",
+      [
+        "대전"
+      ]
+    ],
+    [
+      16,
+      "대전광역시 도시재생활성화지역 파일",
+      "2021년 9월 기준 도시재생활성화지역 자료",
+      "www.data.go.kr/data/15068454/fileData.do",
+      "도시재생 자료",
+      [
+        "대전"
+      ]
+    ],
+    [
+      16,
+      "대전역 도시재생사업 추진현황 파일",
+      "대전시가 공개한 대전역 일원 도시재생사업 기록",
+      "www.data.go.kr/data/15113189/fileData.do",
+      "도시재생 자료",
+      [
+        "대전"
+      ]
+    ],
+    [
+      15,
+      "국토교통 통계누리 통계목록 파일",
+      "주택·건축·토지 등 통계별 원문 URL 목록",
+      "www.data.go.kr/data/15063216/fileData.do",
+      "통계 목록 파일"
+    ]
+  ],
+  "identity": "DIR-1212-01부터 entries 순서",
+  "verifiedLinks": [
+    [
+      "DIR-1211-16",
+      "여행숙박 / 숲속숙소",
+      "서귀포자연휴양림",
+      "https://www.foresttrip.go.kr/rep/or/fcfsRsrvtMain.do?hmpgId=ID02030013&menuId=001001"
+    ],
+    [
+      "DIR-1211-17",
+      "여행숙박 / 숲속숙소",
+      "국립춘천숲체원",
+      "https://www.sooperang.go.kr/rep/ari/selectGnrlRsrvtList.do?hmpgId=FA00006"
+    ],
+    [
+      "DIR-1211-18",
+      "재개발·지역정보 / 도시재생 사업",
+      "강릉시도시재생지원센터",
+      "https://www.gursc.org"
+    ],
+    [
+      "DIR-1211-19",
+      "카페·커뮤니티 / 마을공동체",
+      "제주마을만들기종합지원센터",
+      "https://jejumaeul.or.kr/"
+    ],
+    [
+      "DIR-1211-20",
+      "법무사·전문가 / 중개사 교육",
+      "한국공인중개사협회 사이버교육원",
+      "https://www.karedu.or.kr/course/Ynonline?product_group=01"
+    ],
+    [
+      "DIR-1211-21",
+      "경매·공매 / 공매 결과 API",
+      "온비드 물건 입찰결과 상세 API",
+      "https://www.data.go.kr/data/15157254/openapi.do"
+    ],
+    [
+      "DIR-1211-22",
+      "경매·공매 / 공매 통계 파일",
+      "온비드 지역별 압류재산 통계 파일",
+      "https://www.data.go.kr/data/15140290/fileData.do"
+    ],
+    [
+      "DIR-1211-23",
+      "문화·도서관 / 박물관·전시",
+      "국립춘천박물관",
+      "https://chuncheon.museum.go.kr/kor/index.do"
+    ],
+    [
+      "DIR-1211-24",
+      "문화·도서관 / 박물관·전시",
+      "국립제주박물관",
+      "https://jeju.museum.go.kr/html/kr/"
+    ],
+    [
+      "DIR-1211-25",
+      "취업·교육 / 교육기관 데이터 파일",
+      "제주특별자치도 평생교육기관 현황 파일",
+      "https://www.data.go.kr/data/3084190/fileData.do"
+    ],
+    [
+      "DIR-1211-26",
+      "경매·공매 / 신탁부동산 공매",
+      "한국자산신탁 공매정보",
+      "https://www.kait.com/sale-info/"
+    ],
+    [
+      "DIR-1211-27",
+      "법무사·전문가 / 전문가 검색",
+      "한국감정평가사협회 회원·회원사 검색",
+      "https://www.kapanet.or.kr/appraisal/member-search"
+    ]
+  ],
+  "supplementary": [
+    "www.daejeon.go.kr/jumin/JuminNormalboardList.do?boardId=jumin02&menuSeq=6030",
+    "www.hldcc.or.kr/hp/ci/stretSearchDetail.do"
+  ],
+  "deferred": [
+    "세종 마을공동체",
+    "대전신용보증재단",
+    "대전 소상공인 상권분석",
+    "국립세종도서관",
+    "세종 캠핑장 직접 예약",
+    "NH농협은행",
+    "광주은행",
+    "KB증권",
+    "NH투자증권",
+    "삼성증권",
+    "메리츠증권",
+    "한국투자증권",
+    "대신증권",
+    "교보증권"
+  ],
+  "officeAudit": [
+    {
+      "name": "공실앤톡부동산중개법인",
+      "address": "동탄기흥로 557 , 103호(영천동)",
+      "reg": "41590-2021-20148",
+      "town": "영천동",
+      "evidence": [
+        "공실앤톡부동산중개법인",
+        "41590202120148",
+        "경기도 화성시 동탄구 영천동",
+        "2026-08-04",
+        "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=64"
+      ]
+    },
+    {
+      "name": "동원수공인중개사사무소",
+      "address": "동탄순환대로19길 21 상가2019동 B104호(목동, 동탄동원로얄듀크2차)",
+      "reg": "41590-2023-20099",
+      "town": "목동",
+      "evidence": [
+        "동원수공인중개사사무소",
+        "41590-2023-20099",
+        "목동",
+        "2026-07-31",
+        "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=64"
+      ]
+    },
+    {
+      "name": "동탄역유림프라임공인중개사사무소",
+      "address": "동탄감배산로 143 203동 B138호(여울동, 동탄역 유림노르웨이숲)",
+      "reg": "41590-2021-20248",
+      "town": "여울동",
+      "evidence": [
+        "동탄역유림프라임 공인중개사사무소",
+        "41590-2021-20248",
+        "여울동",
+        "2026-10-30",
+        "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do"
+      ]
+    },
+    {
+      "name": "동탄역자이으뜸공인중개사사무소",
+      "address": "동탄대로24길 117 상가동 23호(영천동 , 동탄파크자이)",
+      "reg": "41597-2026-00031",
+      "town": "영천동",
+      "evidence": [
+        "동탄단지내으뜸공인중개사사무소",
+        "41597-2026-00031",
+        "경기도 화성시 동탄구 동탄대로24길117, 동탄파크자이 단지상가23호",
+        "2026-06-26",
+        "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=115"
+      ]
+    },
+    {
+      "name": "쁘띠린공인중개사사무소",
+      "address": "큰재봉길 29 109호(석우동)",
+      "reg": "41590-2025-20134",
+      "town": "석우동",
+      "evidence": [
+        "쁘띠린 공인중개사사무소",
+        "41590-2025-20134",
+        "동탄구 석우동ㅡ",
+        "2026-10-29",
+        "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=2&q_rowPerPage=10"
+      ]
+    },
+    {
+      "name": "서동탄공인중개사사무소",
+      "address": "남여울3길 3",
+      "reg": "41590-2018-10094",
+      "town": "능동",
+      "evidence": [
+        "서동탄공인중개사사무소",
+        "41590-2018-10094",
+        "화성시 남여울3길3, 107호(능동)",
+        "2026-10-28",
+        "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=2&q_rowPerPage=10"
+      ]
+    },
+    {
+      "name": "월드114공인중개사사무소",
+      "address": "동탄중앙로 187 상가동 106호(반송동)",
+      "reg": "41590-2021-20219",
+      "town": "반송동",
+      "evidence": [
+        "월드114공인중개사사무소",
+        "41590202120219",
+        "경기도 화성시 반송동",
+        "2026-07-31",
+        "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=64"
+      ]
+    },
+    {
+      "name": "타워공인중개사사무소",
+      "address": "노작로 147 601-646호(반송동, 돌모루프라자)",
+      "reg": "41590-2024-20101",
+      "town": "반송동",
+      "evidence": [
+        "타워공인중개사사무소",
+        "41590 2024 20101",
+        "경기도 화성시 반송동",
+        "2026-08-03",
+        "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=64"
+      ]
+    },
+    {
+      "name": "토박이공인중개사사무소",
+      "address": "동탄하나3길 3-8",
+      "reg": "가3629-1193",
+      "town": "",
+      "evidence": [
+        "토박이공인중개사사무소",
+        "가 3629-1193",
+        "화성시 동탄구 동타하나3길 3-8(능동)",
+        "2026-07-31",
+        "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=64"
+      ]
+    },
+    {
+      "name": "동탄1공인중개사사무소",
+      "address": "동탄반석로 72 상가동 104호 (반송동)",
+      "reg": "41590-2017-10055",
+      "town": "반송동",
+      "evidence": null
+    },
+    {
+      "name": "동탄1번지공인중개사사무소",
+      "address": "메타폴리스로 38 105호(반송동)",
+      "reg": "41590-2022-20085",
+      "town": "반송동",
+      "evidence": null
+    },
+    {
+      "name": "동탄1삼성공인중개사사무소",
+      "address": "동학산1길 6-22 1층(석우동)",
+      "reg": "41590-2020-20133",
+      "town": "석우동",
+      "evidence": null
+    },
+    {
+      "name": "동탄21공인중개사사무소",
+      "address": "동탄대로 677-10 107호(영천동)",
+      "reg": "41590-2015-10340",
+      "town": "영천동",
+      "evidence": null
+    },
+    {
+      "name": "동탄2공인중개사사무소",
+      "address": "경기동로 435",
+      "reg": "41590-2017-10065",
+      "town": "",
+      "evidence": null
+    },
+    {
+      "name": "동탄2신안탑공인중개사사무소",
+      "address": "동탄순환대로21길 15",
+      "reg": "41590-2017-10373",
+      "town": "",
+      "evidence": null
+    },
+    {
+      "name": "동탄2아이원공인중개사사무소",
+      "address": "동탄대로1길 20 상가동 103호 (장지동, 화성동탄2엔에이치에프아이원)",
+      "reg": "41597-2026-00080",
+      "town": "장지동",
+      "evidence": null
+    },
+    {
+      "name": "동탄2일등부동산공인중개사사무소",
+      "address": "동탄오산로 29 판매시설동 A-114호(여울동, 동탄역 디에트르퍼스티지)",
+      "reg": "41590-2024-20199",
+      "town": "여울동",
+      "evidence": null
+    },
+    {
+      "name": "동탄IX리치공인중개사사무소",
+      "address": "동탄첨단산업1로 27 근린생활시설동 M41호(영천동, 금강펜테리움IX타워)",
+      "reg": "41590-2022-20155",
+      "town": "영천동",
+      "evidence": null
+    },
+    {
+      "name": "동탄KCC공인중개사사무소",
+      "address": "동탄시범한빛길 40 동탄시범한빛마을 KCC스위첸 상가동 101호",
+      "reg": "가3629-2382",
+      "town": "",
+      "evidence": null
+    },
+    {
+      "name": "동탄SKV1공인중개사사무소",
+      "address": "동탄순환대로 830 169호(영천동)",
+      "reg": "41590-2019-20175",
+      "town": "영천동",
+      "evidence": null
+    }
+  ],
+  "officeStatusConfirmed": 0,
+  "officeChanges": 0,
+  "duplicateServices": [
+    "대한법률구조공단 임대차분쟁조정위원회",
+    "대전도시재생지원센터",
+    "대전일보",
+    "중앙공동주택관리지원센터"
+  ],
+  "next": "서울·인천. 등기·경매·시세, 숙소 및 은행·증권 미확인 경로 우선."
+}

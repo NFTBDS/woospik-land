@@ -1,0 +1,512 @@
+{
+  "date": "2026-12-07",
+  "baseVersion": 11,
+  "newServices": [
+    {
+      "id": "DIR-1207-01",
+      "row": [
+        13,
+        "한국부동산개발협회",
+        "부동산개발업 등록·변경 신고, 사업실적 보고와 협회 교육",
+        "www.koda.or.kr"
+      ],
+      "source": "https://www.koda.or.kr",
+      "i": 1
+    },
+    {
+      "id": "DIR-1207-02",
+      "row": [
+        13,
+        "한국주택협회",
+        "주택사업 관련 협회 정보와 분양대행자 교육 접수",
+        "www.housing.or.kr"
+      ],
+      "source": "https://www.housing.or.kr",
+      "i": 2
+    },
+    {
+      "id": "DIR-1207-03",
+      "row": [
+        15,
+        "국토교통 통계누리",
+        "국토·주택·교통 분야 통계표와 통계자료 검색",
+        "stat.molit.go.kr/portal/main/portalMain.do"
+      ],
+      "source": "https://stat.molit.go.kr/portal/main/portalMain.do",
+      "i": 43
+    },
+    {
+      "id": "DIR-1207-04",
+      "row": [
+        15,
+        "국토교통과학기술진흥원",
+        "국토교통 연구개발 사업과 연구보고서·산업 동향 조회",
+        "www.kaia.re.kr"
+      ],
+      "source": "https://www.kaia.re.kr",
+      "i": 5
+    },
+    {
+      "id": "DIR-1207-05",
+      "row": [
+        16,
+        "부산광역시 정비사업 통합홈페이지",
+        "부산 정비사업 구역과 사업 추진 현황 조회",
+        "dynamice.busan.go.kr"
+      ],
+      "source": "https://dynamice.busan.go.kr",
+      "i": 6
+    },
+    {
+      "id": "DIR-1207-06",
+      "row": [
+        16,
+        "인천광역시 추정분담금 정보시스템",
+        "인천 정비사업 및 추정분담금 정보 조회",
+        "renewal.incheon.go.kr"
+      ],
+      "source": "https://renewal.incheon.go.kr",
+      "i": 7
+    },
+    {
+      "id": "DIR-1207-07",
+      "row": [
+        16,
+        "대전광역시 도시재생지원센터",
+        "대전 도시재생 사업과 지역별 활동 자료",
+        "www.djrc.kr"
+      ],
+      "source": "https://www.djrc.kr",
+      "i": 8
+    },
+    {
+      "id": "DIR-1207-08",
+      "row": [
+        17,
+        "경기주거복지포털 맞춤 서비스 찾기",
+        "경기도 주거복지 지원사업 맞춤 검색",
+        "housing.gg.go.kr/jsp/myfavorite2.do"
+      ],
+      "source": "https://housing.gg.go.kr/jsp/myfavorite2.do",
+      "i": 46
+    },
+    {
+      "id": "DIR-1207-09",
+      "row": [
+        17,
+        "서울 청년안심주택",
+        "서울 청년안심주택 단지 비교와 모집공고 검색",
+        "soco.seoul.go.kr/youth/main/main.do"
+      ],
+      "source": "https://soco.seoul.go.kr/youth/main/main.do",
+      "i": 47
+    },
+    {
+      "id": "DIR-1207-10",
+      "row": [
+        10,
+        "경기기업비서",
+        "경기도 기업의 분야별 지원사업과 신청 공고 조회",
+        "egbiz.or.kr/sp/supportPrjCatList.do"
+      ],
+      "source": "https://egbiz.or.kr/sp/supportPrjCatList.do",
+      "i": 44
+    },
+    {
+      "id": "DIR-1207-11",
+      "row": [
+        10,
+        "기업마당 지원사업 공고",
+        "중소벤처기업부 기업 지원사업 공고 검색",
+        "www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/list.do"
+      ],
+      "source": "https://www.bizinfo.go.kr/web/lay1/bbs/S1T122C128/AS/74/list.do",
+      "i": 45
+    },
+    {
+      "id": "DIR-1207-12",
+      "row": [
+        7,
+        "LX 지적측량신청포털",
+        "한국국토정보공사 지적측량 신청·진행 안내",
+        "baro.lx.or.kr/main.do"
+      ],
+      "source": "https://baro.lx.or.kr/main.do",
+      "i": 54
+    },
+    {
+      "id": "DIR-1207-13",
+      "row": [
+        7,
+        "주소정보누리집 간편주소검색",
+        "도로명·건물명·지번으로 현행 주소와 변경 주소 검색",
+        "juso.go.kr/addrlink/addrMobileLinkUrlSearch.do"
+      ],
+      "source": "https://juso.go.kr/addrlink/addrMobileLinkUrlSearch.do",
+      "i": 55
+    },
+    {
+      "id": "DIR-1207-14",
+      "row": [
+        22,
+        "참가격 생필품 가격정보",
+        "한국소비자원 생필품의 품목별 판매가격 조회",
+        "price.go.kr/tprice/portal/dailynecessitypriceinfo/priceiteminfo/getPriceItemInfoList.do"
+      ],
+      "source": "https://price.go.kr/tprice/portal/dailynecessitypriceinfo/priceiteminfo/getPriceItemInfoList.do",
+      "i": 48
+    },
+    {
+      "id": "DIR-1207-15",
+      "row": [
+        22,
+        "소비자위해감시시스템",
+        "한국소비자원 소비자 위해정보 검색과 위해사례 신고",
+        "www.ciss.go.kr/www/index.do"
+      ],
+      "source": "https://www.ciss.go.kr/www/index.do",
+      "i": 49
+    },
+    {
+      "id": "DIR-1207-16",
+      "row": [
+        23,
+        "홍수위험지도 정보시스템",
+        "하천범람·도시침수 시나리오별 범위와 깊이 지도 조회",
+        "floodmap.go.kr"
+      ],
+      "source": "https://floodmap.go.kr",
+      "i": 19
+    },
+    {
+      "id": "DIR-1207-17",
+      "row": [
+        23,
+        "생활안전지도",
+        "행정안전부 생활안전지도와 시설물 안전정보 조회",
+        "www.safemap.go.kr/main/smap.do"
+      ],
+      "source": "https://www.safemap.go.kr/main/smap.do",
+      "i": 50
+    },
+    {
+      "id": "DIR-1207-18",
+      "row": [
+        24,
+        "공주한옥마을",
+        "충남 공주 · 충남관광에서 한옥 숙박 위치·이용 안내 확인",
+        "tour.chungnam.go.kr/prog/trsrcn/kor/sub02_01_02/view.do?trsrcnNo=179",
+        "한옥·체험"
+      ],
+      "source": "https://tour.chungnam.go.kr/prog/trsrcn/kor/sub02_01_02/view.do?trsrcnNo=179",
+      "i": 56
+    }
+  ],
+  "existingLinks": [
+    {
+      "name": "대한법무사협회",
+      "url": "https://kjaar.kabl.kr",
+      "status": "접속 확인 보류"
+    },
+    {
+      "name": "한국공인중개사협회",
+      "url": "https://www.kar.or.kr",
+      "status": "정상"
+    },
+    {
+      "name": "한국세무사회 세무사 찾기",
+      "url": "https://www.kacpta.or.kr/kacpta_view/kac_search/taxAccountantCode_n.asp",
+      "status": "접속 확인 보류"
+    },
+    {
+      "name": "대한변호사협회",
+      "url": "https://www.koreanbar.or.kr",
+      "status": "정상"
+    },
+    {
+      "name": "한국감정평가사협회",
+      "url": "https://www.kapanet.or.kr",
+      "status": "정상"
+    },
+    {
+      "name": "마이홈포털",
+      "url": "https://www.myhome.go.kr",
+      "status": "접속 확인 보류"
+    },
+    {
+      "name": "공동주택관리정보시스템 K-apt",
+      "url": "https://www.k-apt.go.kr",
+      "status": "직접 연결 주소 개선"
+    },
+    {
+      "name": "하자심사·분쟁조정위원회",
+      "url": "https://www.adc.go.kr",
+      "status": "접속 확인 보류"
+    },
+    {
+      "name": "중앙공동주택관리 분쟁조정위원회",
+      "url": "https://namc.molit.go.kr",
+      "status": "본문 미확인"
+    },
+    {
+      "name": "중앙공동주택관리지원센터",
+      "url": "https://myapt.molit.go.kr",
+      "status": "본문 미확인"
+    }
+  ],
+  "officeComparison": [
+    {
+      "row": [
+        "쁘띠린공인중개사사무소",
+        "큰재봉길 29 109호(석우동)",
+        "41590-2025-20134",
+        "석우동"
+      ],
+      "n": "쁘띠린 공인중개사사무소",
+      "officialAddress": "동탄구 석우동ㅡ",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=2&q_rowPerPage=10",
+      "recordDate": "2026-10-29"
+    },
+    {
+      "row": [
+        "서동탄공인중개사사무소",
+        "남여울3길 3",
+        "41590-2018-10094",
+        "능동"
+      ],
+      "n": "서동탄공인중개사사무소",
+      "officialAddress": "화성시 남여울3길3, 107호(능동)",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=2&q_rowPerPage=10",
+      "recordDate": "2026-10-28"
+    },
+    {
+      "row": [
+        "반도조아공인중개사사무소",
+        "동탄기흥로 479-12 상가C동 101호(여울동,동탄역반도유보라아이비파크6.0)",
+        "41590-2015-10309",
+        "여울동"
+      ],
+      "n": "반도조아공인중개사사무소",
+      "officialAddress": "경기도 화성시 동탄기흥로 479-12 상가 c동101호",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=3&q_rowPerPage=10",
+      "recordDate": "2026-10-28"
+    },
+    {
+      "row": [
+        "보라공인중개사사무소",
+        "동탄광역환승로 62 더시티201동 804호(여울동, 동탄역 삼정그린코아)",
+        "41590-2024-20178",
+        "여울동"
+      ],
+      "n": "보라공인중개사사무소",
+      "officialAddress": "여울동",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=3&q_rowPerPage=10",
+      "recordDate": "2026-10-27"
+    },
+    {
+      "row": [
+        "집집공인중개사사무소",
+        "동탄대로5길 21 E420호(내부2호)(송동, 라크몽)",
+        "41590-2024-20181",
+        "송동"
+      ],
+      "n": "집집공인중개사사무소",
+      "officialAddress": "송동",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=4&q_rowPerPage=10",
+      "recordDate": "2026-10-27"
+    },
+    {
+      "row": [
+        "청담부동산공인중개사사무소",
+        "동탄감배산로 143 203동(여울동, 근린생활시설) 163호",
+        "41590-2024-20079",
+        "여울동"
+      ],
+      "n": "청담부동산공인중개사사무소",
+      "officialAddress": "화성시 동탄구 동탄감배산로 143, 203-163",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=6&q_rowPerPage=10",
+      "recordDate": "2026-10-26"
+    },
+    {
+      "row": [
+        "풍성한공인중개사사무소",
+        "동탄역로 102 판매시설 1008호(여울동, 동탄역 린스트라우스)",
+        "가3629-1730",
+        "여울동"
+      ],
+      "n": "풍성한공인중개사사무소",
+      "officialAddress": "경기도 화성시 동탄구 동탄역로 102, 1008호(여울동, 동탄역린스트라우스)",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=6&q_rowPerPage=10",
+      "recordDate": "2026-10-24"
+    },
+    {
+      "row": [
+        "동탄공인중개사사무소",
+        "동탄대로 635 1동 202호(영천동, SH TIME SQUARE1)",
+        "41590-2021-20095",
+        "영천동"
+      ],
+      "n": "동탄공인중개사",
+      "officialAddress": "화성시 동탄구 동탄대로 635 202호",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=7&q_rowPerPage=10",
+      "recordDate": "2026-10-22"
+    },
+    {
+      "row": [
+        "동탄역예미지시그너스공인중개사사무소",
+        "동탄역로 196 판매시설 L1-109호(여울동, 동탄역 예미지 시그너스)",
+        "가3629-2209",
+        "여울동"
+      ],
+      "n": "동탄역예미지시그너스공인중개사사무소",
+      "officialAddress": "경기도 화성시 동탄역로 196, 판매시설 L1-109호",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=8&q_rowPerPage=10",
+      "recordDate": "2026-10-21"
+    },
+    {
+      "row": [
+        "뉴서해공인중개사사무소",
+        "동탄반석로 99 상가동 108호(반송동)",
+        "41590-2018-10287",
+        "반송동"
+      ],
+      "n": "뉴서해공인중개사사무소",
+      "officialAddress": "반송동",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=15&q_rowPerPage=10",
+      "recordDate": "2026-10-17"
+    },
+    {
+      "row": [
+        "동탄역예미지Swan공인중개사사무소",
+        "동탄역로 196 판매시설 L1-109호(여울동, 동탄역 예미지 시그너스)",
+        "가3629-1662",
+        "여울동"
+      ],
+      "n": "동탄역예미지Swan공인중개사사무소",
+      "officialAddress": "경기도 화성시 동탄역로 196, 판매시설 L1-109호",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=15&q_rowPerPage=10",
+      "recordDate": "2026-10-17"
+    },
+    {
+      "row": [
+        "동탄역Q공인중개사사무소",
+        "동탄역로 124 제1동 104호(여울동, 동탄역윤정프라자)",
+        "41590-2021-20009",
+        "여울동"
+      ],
+      "n": "동탄역Q공인중개사사무소",
+      "officialAddress": "경기도 화성시 동탄구 여울동 968-6. 104호 (여울동, 동탄역윤정프라자)",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=15&q_rowPerPage=10",
+      "recordDate": "2026-10-17"
+    },
+    {
+      "row": [
+        "금강IX타워공인중개사사무소",
+        "동탄첨단산업1로 20 , 108호(영천동)",
+        "41590-2021-20256",
+        "영천동"
+      ],
+      "n": "금강IX타워공인중개사 사무소",
+      "officialAddress": "경기도 화성시 동탄구 영천동 831-1 삼성테크노타워 108호",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=15&q_rowPerPage=10",
+      "recordDate": "2026-10-16"
+    },
+    {
+      "row": [
+        "동탄역시글로대표공인중개사사무소",
+        "동탄대로23안길 30 코벤트워크동탄201동 130호 (영천동, 동탄역 금강펜테리움 더 시글로)",
+        "41590-2023-20198",
+        "영천동"
+      ],
+      "n": "동탄역시글로대표공인중개사사무소",
+      "officialAddress": "경기도 화성시 동탄구 영천동",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=15&q_rowPerPage=10",
+      "recordDate": "2026-10-15"
+    },
+    {
+      "row": [
+        "신일삼성공인중개사사무소",
+        "동탄공원로 21-41 상가동 110호(능동)",
+        "41590-2021-20244",
+        "능동"
+      ],
+      "n": "신일삼성공인중개사사무소",
+      "officialAddress": "경기도 화성시 동탄공원로 21-41,싱기덩 110호 (능동)",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=16&q_rowPerPage=10",
+      "recordDate": "2026-10-13"
+    },
+    {
+      "row": [
+        "남일공인중개사사무소",
+        "남여울2길 17-14 101호",
+        "41597-2026-00019",
+        ""
+      ],
+      "n": "남일 공인중개사무소",
+      "officialAddress": "화성시 동탄구 남여울2길 17-14",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=16&q_rowPerPage=10",
+      "recordDate": "2026-10-13"
+    },
+    {
+      "row": [
+        "미조아이파크공인중개사사무소",
+        "동탄대로4길 123 상가동 101호(장지동, 동탄2아이파크)",
+        "41590-2019-20022",
+        "장지동"
+      ],
+      "n": "미조아이파크공인중개사사무소",
+      "officialAddress": "화성시 장지동",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=16&q_rowPerPage=10",
+      "recordDate": "2026-10-13"
+    },
+    {
+      "row": [
+        "(구)상가거래소공인중개사사무소",
+        "동탄반송길 8 101호(반송동)",
+        "41590-2017-10398",
+        "반송동"
+      ],
+      "n": "(구)상가거래소공인중개사사무소",
+      "officialAddress": "경기도 화성시 반송동 34-10, 101호",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=16&q_rowPerPage=10",
+      "recordDate": "2026-10-12"
+    },
+    {
+      "row": [
+        "동탄역우미부자맘공인중개사사무소",
+        "동탄역로 102 판매시설 1113호(여울동, 동탄역린스트라우스)",
+        "41590-2020-20010",
+        "여울동"
+      ],
+      "n": "동탄역우미부자맘공인중개사사무소",
+      "officialAddress": "경기도 화성시 동탄역로 102 판매시설 1113호 (여울동, 동탄역린스트라우스)",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=16&q_rowPerPage=10",
+      "recordDate": "2026-10-10"
+    },
+    {
+      "row": [
+        "랜시티공인중개사사무소",
+        "남여울2길 17-14 1층 일부(능동)",
+        "41590-2024-20102",
+        "능동"
+      ],
+      "n": "랜시티공인중개사무소",
+      "officialAddress": "화성시 동탄구 남여울2길 17-14",
+      "source": "https://www.hscity.go.kr/www/estateSlfctrlChck/BD_selectEstateSlfctrlChckList.do?q_currPage=16&q_rowPerPage=10",
+      "recordDate": "2026-10-10"
+    }
+  ],
+  "officeStatus": "자율점검 자료와 등록번호 대조. 경기부동산포털 실시간 상태 미확인.",
+  "pendingFinancial": [
+    "교보증권",
+    "한국투자증권",
+    "메리츠증권",
+    "NH농협은행",
+    "삼성증권",
+    "광주은행",
+    "대신증권",
+    "NH투자증권",
+    "KB증권"
+  ],
+  "next": "시세·임대차·등기·경매·건축·청약, 건강·취업, 충북·충남 지역 서비스. 동탄 상호 차이와 영업상태 재조회."
+}
