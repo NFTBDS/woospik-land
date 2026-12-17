@@ -1,1 +1,8 @@
-{"site":"WOOSPIK LAND","check":"git-to-netlify-test-20261217","status":"repository-test","baseline":"v24"}
+{
+  "site": "WOOSPIK LAND",
+  "check": "git-to-netlify-v25-reconciliation-20261217",
+  "directoryCount": 470,
+  "lifeCount": 205,
+  "officeRecords": 882,
+  "baseline": "v24 + 19 verified records"
+}
